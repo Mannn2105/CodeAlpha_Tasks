@@ -1,0 +1,1001 @@
+﻿review,cleaned_review,original_label,sentiment,compound_score,dominant_emotion,detected_emotions,anger,anticipation,disgust,fear,joy,sadness,surprise,trust
+So there is no way for me to plug it in here in the US unless I go by a converter.,so there is no way for me to plug it in here in the us unless i go by a converter,0,Negative,-0.3535,No dominant emotion,,0,0,0,0,0,0,0,0
+"Good case, Excellent value.",good case excellent value,1,Positive,0.8402,joy,"anticipation, fear, joy, sadness, surprise, trust",0,1,0,1,2,1,1,2
+Great for the jawbone.,great for the jawbone,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Tied to charger for conversations lasting more than 45 minutes.MAJOR PROBLEMS!!,tied to charger for conversations lasting more than minutes major problems,0,Negative,-0.6145,fear,"fear, sadness",0,0,0,1,0,1,0,0
+The mic is great.,the mic is great,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+I have to jiggle the plug to get it to line up right to get decent volume.,i have to jiggle the plug to get it to line up right to get decent volume,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"If you have several dozen or several hundred contacts, then imagine the fun of sending each of them one by one.",if you have several dozen or several hundred contacts then imagine the fun of sending each of them one by one,0,Positive,0.5106,anticipation,"anticipation, joy",0,1,0,0,1,0,0,0
+If you are Razr owner...you must have this!,if you are razr owner you must have this,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Needless to say, I wasted my money.",needless to say i wasted my money,0,Negative,-0.4939,anger,"anger, anticipation, disgust, joy, surprise, trust",2,1,1,0,1,0,1,1
+What a waste of money and time!.,what a waste of money and time,0,Negative,-0.4753,anticipation,"anger, anticipation, disgust, joy, surprise, trust",1,2,1,0,1,0,1,1
+And the sound quality is great.,and the sound quality is great,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+He was very impressed when going from the original battery to the extended battery.,he was very impressed when going from the original battery to the extended battery,1,Positive,0.6901,anger,anger,2,0,0,0,0,0,0,0
+If the two were seperated by a mere 5+ ft I started to notice excessive static and garbled sound from the headset.,if the two were seperated by a mere ft i started to notice excessive static and garbled sound from the headset,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Very good quality though,very good quality though,1,Positive,0.4927,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"The design is very odd, as the ear ""clip"" is not very comfortable at all.",the design is very odd as the ear clip is not very comfortable at all,0,Negative,-0.6717,No dominant emotion,,0,0,0,0,0,0,0,0
+Highly recommend for any one who has a blue tooth phone.,highly recommend for any one who has a blue tooth phone,1,Positive,0.4201,sadness,"sadness, trust",0,0,0,0,0,1,0,1
+I advise EVERYONE DO NOT BE FOOLED!,i advise everyone do not be fooled,0,Positive,0.4622,trust,trust,0,0,0,0,0,0,0,1
+So Far So Good!.,so far so good,1,Positive,0.6556,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Works great!.,works great,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+It clicks into place in a way that makes you wonder how long that mechanism would last.,it clicks into place in a way that makes you wonder how long that mechanism would last,0,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+"I went on Motorola's website and followed all directions, but could not get it to pair again.",i went on motorola's website and followed all directions but could not get it to pair again,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I bought this to use with my Kindle Fire and absolutely loved it!,i bought this to use with my kindle fire and absolutely loved it,1,Positive,0.474,fear,fear,0,0,0,1,0,0,0,0
+The commercials are the most misleading.,the commercials are the most misleading,0,Negative,-0.4576,anger,"anger, disgust",1,0,1,0,0,0,0,0
+I have yet to run this new battery below two bars and that's three days without charging.,i have yet to run this new battery below two bars and that's three days without charging,1,Neutral,0.0,anger,anger,1,0,0,0,0,0,0,0
+I bought it for my mother and she had a problem with the battery.,i bought it for my mother and she had a problem with the battery,0,Negative,-0.4019,sadness,"anger, anticipation, fear, joy, sadness, trust",1,1,0,1,1,2,0,1
+Great Pocket PC / phone combination.,great pocket pc phone combination,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+I've owned this phone for 7 months now and can say that it's the best mobile phone I've had.,i've owned this phone for months now and can say that it's the best mobile phone i've had,1,Positive,0.6369,anticipation,anticipation,0,1,0,0,0,0,0,0
+I didn't think that the instructions provided were helpful to me.,i didn't think that the instructions provided were helpful to me,0,Positive,0.4215,trust,"joy, trust",0,0,0,0,1,0,0,2
+People couldnt hear me talk and I had to pull out the earphone and talk on the phone.,people couldnt hear me talk and i had to pull out the earphone and talk on the phone,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Doesn't hold charge.,doesn't hold charge,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"This is a simple little phone to use, but the breakage is unacceptible.",this is a simple little phone to use but the breakage is unacceptible,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+This product is ideal for people like me whose ears are very sensitive.,this product is ideal for people like me whose ears are very sensitive,1,Positive,0.7096,No dominant emotion,,0,0,0,0,0,0,0,0
+It is unusable in a moving car at freeway speed.,it is unusable in a moving car at freeway speed,0,Positive,0.0516,No dominant emotion,,0,0,0,0,0,0,0,0
+I have two more years left in this contract and I hate this phone.,i have two more years left in this contract and i hate this phone,0,Negative,-0.5719,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Car charger as well as AC charger are included to make sure you never run out of juice.Highy recommended,car charger as well as ac charger are included to make sure you never run out of juice highy recommended,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+You need at least 3 mins to get to your phone book from the time you first turn on the phone.Battery life is short.,you need at least mins to get to your phone book from the time you first turn on the phone battery life is short,0,Neutral,0.0,anger,"anger, anticipation",1,1,0,0,0,0,0,0
+It has kept up very well.,it has kept up very well,1,Positive,0.3384,No dominant emotion,,0,0,0,0,0,0,0,0
+Poor Talk Time Performance.,poor talk time performance,0,Negative,-0.4767,anticipation,anticipation,0,1,0,0,0,0,0,0
+The case is great and works fine with the 680.,the case is great and works fine with the,1,Positive,0.7096,fear,"fear, sadness",0,0,0,1,0,1,0,0
+worthless product.,worthless product,0,Negative,-0.4404,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+"It has a great camera thats 2MP, and the pics are nice and clear with great picture quality.",it has a great camera thats mp and the pics are nice and clear with great picture quality,1,Positive,0.9274,No dominant emotion,,0,0,0,0,0,0,0,0
+I was not impressed by this product.,i was not impressed by this product,0,Negative,-0.3724,No dominant emotion,,0,0,0,0,0,0,0,0
+Nice headset priced right.,nice headset priced right,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+I only hear garbage for audio.,i only hear garbage for audio,0,Neutral,0.0,disgust,disgust,0,0,1,0,0,0,0,0
+Excellent bluetooth headset.,excellent bluetooth headset,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+It has all the features I want,it has all the features i want,1,Positive,0.0772,No dominant emotion,,0,0,0,0,0,0,0,0
+Who in their right mind is gonna buy this battery?.,who in their right mind is gonna buy this battery,0,Neutral,0.0,anger,anger,1,0,0,0,0,0,0,0
+AFTER ARGUING WITH VERIZON REGARDING THE DROPPED CALLS WE RETURNED THE PHONES AFTER TWO DAYS.,after arguing with verizon regarding the dropped calls we returned the phones after two days,0,Negative,-0.4588,No dominant emotion,,0,0,0,0,0,0,0,0
+This case seems well made.,this case seems well made,1,Positive,0.2732,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Disappointed with battery.,disappointed with battery,0,Negative,-0.4767,anger,"anger, disgust, sadness",2,0,1,0,0,1,0,0
+Not loud enough and doesn't turn on like it should.,not loud enough and doesn't turn on like it should,0,Negative,-0.2755,No dominant emotion,,0,0,0,0,0,0,0,0
+good protection and does not make phone too bulky.,good protection and does not make phone too bulky,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+A usable keyboard actually turns a PDA into a real-world useful machine instead of just a neat gadget.,a usable keyboard actually turns a pda into a real world useful machine instead of just a neat gadget,1,Positive,0.7096,trust,trust,0,0,0,0,0,0,0,2
+This phone is pretty sturdy and I've never had any large problems with it.,this phone is pretty sturdy and i've never had any large problems with it,1,Positive,0.128,anticipation,"anticipation, fear, joy, sadness, trust",0,1,0,1,1,1,0,1
+I love this thing!,i love this thing,1,Positive,0.6696,joy,joy,0,0,0,0,1,0,0,0
+Everything about it is fine and reasonable for the price i.e.,everything about it is fine and reasonable for the price i e,1,Positive,0.2023,No dominant emotion,,0,0,0,0,0,0,0,0
+VERY DISAPPOINTED.,very disappointed,0,Negative,-0.5256,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+I even dropped this phone into a stream and it was submerged for 15 seconds and it still works great!,i even dropped this phone into a stream and it was submerged for seconds and it still works great,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+I have been very happy with the 510 and have had NO complaints from any one regarding my sound quality on their end.,i have been very happy with the and have had no complaints from any one regarding my sound quality on their end,1,Positive,0.6724,anger,"anger, anticipation, joy, trust",1,1,0,0,1,0,0,1
+The buttons for on and off are bad.,the buttons for on and off are bad,0,Negative,-0.5423,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Essentially you can forget Microsoft's tech support.,essentially you can forget microsoft's tech support,0,Positive,0.2023,No dominant emotion,,0,0,0,0,0,0,0,0
+"I really recommend this faceplates since it looks very nice, elegant and cool.",i really recommend this faceplates since it looks very nice elegant and cool,1,Positive,0.8901,joy,"joy, trust",0,0,0,0,1,0,0,1
+These headphones were a great find - and I think they are perhaps the best purchase I've made in the last several years - seriously.,these headphones were a great find and i think they are perhaps the best purchase i've made in the last several years seriously,1,Positive,0.8225,No dominant emotion,,0,0,0,0,0,0,0,0
+Buy a different phone - but not this.,buy a different phone but not this,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+You have to hold the phone at a particular angle for the other party to hear you clearly.,you have to hold the phone at a particular angle for the other party to hear you clearly,0,Positive,0.6597,No dominant emotion,,0,0,0,0,0,0,0,0
+The one big drawback of the MP3 player is that the buttons on the phone's front cover that let you pause and skip songs lock out after a few seconds.,the one big drawback of the mp player is that the buttons on the phone's front cover that let you pause and skip songs lock out after a few seconds,0,Neutral,0.0,trust,trust,0,0,0,0,0,0,0,1
+"A week later after I activated it, it suddenly died.",a week later after i activated it it suddenly died,0,Negative,-0.5574,surprise,surprise,0,0,0,0,0,0,1,0
+It feels more comfortable than most headsets because I wear glasses and that gets in the way sometimes.,it feels more comfortable than most headsets because i wear glasses and that gets in the way sometimes,1,Positive,0.5563,trust,trust,0,0,0,0,0,0,0,1
+Great for iPODs too.,great for ipods too,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+This device is great in several situations:1.),this device is great in several situations,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Mic Doesn't work.,mic doesn't work,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Even in my BMW 3 series which is fairly quiet, I have trouble hearing what the other person is saying.",even in my bmw series which is fairly quiet i have trouble hearing what the other person is saying,0,Negative,-0.4019,trust,"fear, sadness, trust",0,0,0,1,0,1,0,2
+Great choice!,great choice,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+Nice docking station for home or work.,nice docking station for home or work,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+This is a beautiful phone.,this is a beautiful phone,1,Positive,0.5994,joy,joy,0,0,0,0,1,0,0,0
+Love this product.,love this product,1,Positive,0.6369,joy,joy,0,0,0,0,1,0,0,0
+Do Not Buy for D807...wrongly advertised for D807.,do not buy for d wrongly advertised for d,0,Neutral,0.0,anger,"anger, fear, sadness",1,0,0,1,0,1,0,0
+This is a great little item.,this is a great little item,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+"I love this phone , It is very handy and has a lot of features .",i love this phone it is very handy and has a lot of features,1,Positive,0.6369,joy,joy,0,0,0,0,1,0,0,0
+I purchased this and within 2 days it was no longer working!!!!!!!!!,i purchased this and within days it was no longer working,0,Negative,-0.5216,No dominant emotion,,0,0,0,0,0,0,0,0
+I wear it everyday and it holds up very well.,i wear it everyday and it holds up very well,1,Positive,0.3384,trust,trust,0,0,0,0,0,0,0,1
+Not a good bargain.,not a good bargain,0,Negative,-0.4585,trust,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,2
+"Well packaged, arrived on time, and works as intended.",well packaged arrived on time and works as intended,1,Positive,0.2732,anticipation,anticipation,0,2,0,0,0,0,0,0
+The battery runs down quickly.,the battery runs down quickly,0,Neutral,0.0,anger,anger,1,0,0,0,0,0,0,0
+"This item worked great, but it broke after 6 months of use.",this item worked great but it broke after months of use,0,Negative,-0.2846,fear,"fear, sadness",0,0,0,1,0,1,0,0
+The headsets are easy to use and everyone loves them.,the headsets are easy to use and everyone loves them,1,Positive,0.765,joy,joy,0,0,0,0,1,0,0,0
+This phone works great.,this phone works great,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+The construction of the headsets is poor.,the construction of the headsets is poor,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+Product was excellent and works better than the verizon one and Boy was it cheaper!,product was excellent and works better than the verizon one and boy was it cheaper,1,Positive,0.784,disgust,"disgust, joy, trust",0,0,1,0,1,0,0,1
+The phone loads super!,the phone loads super,1,Positive,0.636,No dominant emotion,,0,0,0,0,0,0,0,0
+"For a product that costs as much as this one does, I expect it to work far better and with greater ease than this thing does.",for a product that costs as much as this one does i expect it to work far better and with greater ease than this thing does,0,Positive,0.7845,anticipation,"anticipation, surprise, trust",0,1,0,0,0,0,1,1
+Made very sturdy.,made very sturdy,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Worked great!.,worked great,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+The ear buds only play music in one ear.,the ear buds only play music in one ear,0,Positive,0.34,joy,"joy, sadness",0,0,0,0,1,1,0,0
+Dont waste your money...,dont waste your money,0,Positive,0.3252,anger,"anger, anticipation, disgust, joy, surprise, trust",1,1,1,0,1,0,1,1
+Will order from them again!,will order from them again,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+If you plan to use this in a car forget about it.,if you plan to use this in a car forget about it,0,Negative,-0.2263,anticipation,anticipation,0,1,0,0,0,0,0,0
+I found this product to be waaay too big.,i found this product to be waaay too big,0,Neutral,0.0,joy,"joy, trust",0,0,0,0,1,0,0,1
+Best I've found so far .... I've tried 2 other bluetooths and this one has the best quality (for both me and the listener) as well as ease of using.,best i've found so far i've tried other bluetooths and this one has the best quality for both me and the listener as well as ease of using,1,Positive,0.9186,joy,"joy, trust",0,0,0,0,1,0,0,1
+I'm very disappointed with my decision.,i'm very disappointed with my decision,0,Negative,-0.5256,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+Integrated seamlessly with the Motorola RAZR phone.,integrated seamlessly with the motorola razr phone,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Buyer Beware, you could flush money right down the toilet.",buyer beware you could flush money right down the toilet,0,Neutral,0.0,anticipation,"anger, anticipation, disgust, fear, joy, surprise, trust",1,2,1,1,1,0,1,1
+Definitely a bargain.,definitely a bargain,1,Positive,0.5423,trust,trust,0,0,0,0,0,0,0,1
+The price was very good and with the free shipping and all it was a good purchase.,the price was very good and with the free shipping and all it was a good purchase,1,Positive,0.8553,anticipation,"anticipation, joy, surprise, trust",0,2,0,0,2,0,2,2
+I received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.,i received my supposedly new motorola and apparently there was not a match between the phone and the charger,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Pros:-Good camera - very nice pictures , also has cool styles like black and white, and more.",pros good camera very nice pictures also has cool styles like black and white and more,1,Positive,0.7841,anticipation,"anticipation, joy, sadness, surprise, trust",0,2,0,0,2,1,1,2
+"That's a huge design flaw (unless I'm not using it correctly, which I don't think is the case).",that's a huge design flaw unless i'm not using it correctly which i don't think is the case,0,Positive,0.3182,sadness,"fear, sadness",0,0,0,1,0,2,0,0
+"I love my 350 headset.. My Jabra350 bluetooth headset is great, the reception is very good and the ear piece is a comfortable fit.",i love my headset my jabra bluetooth headset is great the reception is very good and the ear piece is a comfortable fit,1,Positive,0.9538,joy,"anticipation, joy, surprise, trust",0,1,0,0,2,0,1,1
+"The camera, although rated at an impressive 1.3 megapixels, renders images that fall well below expectations of such a relatively high resolution.",the camera although rated at an impressive megapixels renders images that fall well below expectations of such a relatively high resolution,0,Positive,0.6597,anticipation,"anticipation, sadness",0,1,0,0,0,1,0,0
+I purcashed this for the car charger and it does not work.,i purcashed this for the car charger and it does not work,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Sound quality on both end is excellent, I use headset to call my wife and ask my wife to use headset to call me !2.",sound quality on both end is excellent i use headset to call my wife and ask my wife to use headset to call me,1,Positive,0.6114,joy,"joy, trust",0,0,0,0,1,0,0,1
+This phone is slim and light and the display is beautiful.,this phone is slim and light and the display is beautiful,1,Positive,0.5994,joy,joy,0,0,0,0,1,0,0,0
+its a little geeky but i think thats its sex on toast and it rocks and oozes sex right down to its battery embedded sleek stylish leather case.,its a little geeky but i think thats its sex on toast and it rocks and oozes sex right down to its battery embedded sleek stylish leather case,1,Neutral,-0.0396,joy,"anger, anticipation, disgust, fear, joy, sadness, trust",1,2,1,1,3,1,0,2
+"Great product, fast shipping!.",great product fast shipping,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+Absolutely great.,absolutely great,1,Positive,0.659,No dominant emotion,,0,0,0,0,0,0,0,0
+The keyboard is a nice compromise between a full QWERTY and the basic cell phone number keypad.,the keyboard is a nice compromise between a full qwerty and the basic cell phone number keypad,1,Positive,0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+i got this phone around the end of may and i'm completely unhappy with it.,i got this phone around the end of may and i'm completely unhappy with it,0,Negative,-0.4754,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+It is very comfortable on the ear.,it is very comfortable on the ear,1,Positive,0.5563,No dominant emotion,,0,0,0,0,0,0,0,0
+It has been a winner for us.,it has been a winner for us,1,Positive,0.5859,anticipation,"anticipation, joy, surprise",0,1,0,0,1,0,1,0
+)Setup couldn't have been simpler.,setup couldn't have been simpler,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I've tried several different earpieces for my cell phone and this Jabra one is the first one I've found that fits my ear comfortably.,i've tried several different earpieces for my cell phone and this jabra one is the first one i've found that fits my ear comfortably,1,Positive,0.4215,joy,"joy, trust",0,0,0,0,1,0,0,1
+Could not get strong enough signal.,could not get strong enough signal,0,Negative,-0.4023,No dominant emotion,,0,0,0,0,0,0,0,0
+Iam very pleased with my purchase.,iam very pleased with my purchase,1,Positive,0.4927,joy,joy,0,0,0,0,1,0,0,0
+Bad Quality.,bad quality,0,Negative,-0.5423,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Gets the job done.,gets the job done,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Great audio!.,great audio,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+Basically the service was very bad.,basically the service was very bad,0,Negative,-0.5849,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+it did not work in my cell phone plug i am very up set with the charger!.,it did not work in my cell phone plug i am very up set with the charger,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"I've only had my bluetooth for a few weeks, but I really like it.",i've only had my bluetooth for a few weeks but i really like it,1,Positive,0.5704,No dominant emotion,,0,0,0,0,0,0,0,0
+The BT headset was such a disapoinment.,the bt headset was such a disapoinment,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+It is so small and you don't even realize that it is there after a while of getting used to it.,it is so small and you don't even realize that it is there after a while of getting used to it,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The accompanied software is almost brilliant.,the accompanied software is almost brilliant,1,Positive,0.5434,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Headset works great & was packaged nicely to avoid any damage.,headset works great was packaged nicely to avoid any damage,1,Positive,0.3818,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+!I definitly recommend!!,i definitly recommend,1,Positive,0.5229,trust,trust,0,0,0,0,0,0,0,1
+Buyer--Be Very Careful!!!!!.,buyer be very careful,0,Positive,0.4698,No dominant emotion,,0,0,0,0,0,0,0,0
+The majority of the Logitech earbud headsets failed.,the majority of the logitech earbud headsets failed,0,Negative,-0.5106,joy,"joy, trust",0,0,0,0,1,0,0,1
+Very good stuff for the price.,very good stuff for the price,1,Positive,0.4927,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+My headset works just peachy-keen.,my headset works just peachy keen,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+In my house I was getting dropped coverage upstairs and no coverage in my basement.,in my house i was getting dropped coverage upstairs and no coverage in my basement,0,Negative,-0.296,No dominant emotion,,0,0,0,0,0,0,0,0
+Voice recognition is tremendous!,voice recognition is tremendous,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+What a waste.,what a waste,0,Negative,-0.4215,disgust,disgust,0,0,1,0,0,0,0,0
+"During several different 2 minute calls, I experienced 5 drops and it was in an area that had 5 bars.",during several different minute calls i experienced drops and it was in an area that had bars,0,Neutral,0.0,trust,trust,0,0,0,0,0,0,0,1
+I was not happy with this item.,i was not happy with this item,0,Negative,-0.4585,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+very disappointed.,very disappointed,0,Negative,-0.5256,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+The phone takes FOREVER to charge like 2 to 5 hours literally.,the phone takes forever to charge like to hours literally,0,Positive,0.3612,No dominant emotion,,0,0,0,0,0,0,0,0
+I got this phone on reccomendation from a relative and I'm glad I did.,i got this phone on reccomendation from a relative and i'm glad i did,1,Positive,0.4588,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+What a waste of time!,what a waste of time,0,Negative,-0.4753,anticipation,"anticipation, disgust",0,1,1,0,0,0,0,0
+Its reception is very very poor.,its reception is very very poor,0,Negative,-0.5678,No dominant emotion,,0,0,0,0,0,0,0,0
+Items stated as included from the description ARE NOT INCLUDED.,items stated as included from the description are not included,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"After 3 months, screen just went black all of a sudden.",after months screen just went black all of a sudden,0,Neutral,0.0,sadness,"sadness, surprise",0,0,0,0,0,1,1,0
+I Was Hoping for More.,i was hoping for more,0,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+"Audio Quality is poor, very poor.",audio quality is poor very poor,0,Negative,-0.7574,No dominant emotion,,0,0,0,0,0,0,0,0
+I had absolutely no problem with this headset linking to my 8530 Blackberry Curve!,i had absolutely no problem with this headset linking to my blackberry curve,1,Positive,0.4804,fear,"fear, sadness",0,0,0,1,0,1,0,0
+"I know that sounds funny, but to me it seemed like sketchy technology that wouldn't work well.Well, this one works great.",i know that sounds funny but to me it seemed like sketchy technology that wouldn't work well well this one works great,1,Positive,0.8968,No dominant emotion,,0,0,0,0,0,0,0,0
+I've bought $5 wired headphones that sound better than these.,i've bought wired headphones that sound better than these,0,Positive,0.4404,No dominant emotion,,0,0,0,0,0,0,0,0
+This phone is very fast with sending any kind of messages and web browsing is significantly faster than previous phones i have used.,this phone is very fast with sending any kind of messages and web browsing is significantly faster than previous phones i have used,1,Neutral,0.0,joy,"joy, trust",0,0,0,0,1,0,0,1
+"Nice quality build, unlike some cheap s*** out there.",nice quality build unlike some cheap s out there,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+This item is fantastic and works perfectly!,this item is fantastic and works perfectly,1,Positive,0.8439,No dominant emotion,,0,0,0,0,0,0,0,0
+And I just love the colors!,and i just love the colors,1,Positive,0.6696,joy,joy,0,0,0,0,1,0,0,0
+W810i is just SUPERB.,w i is just superb,1,Positive,0.7034,No dominant emotion,,0,0,0,0,0,0,0,0
+"All I can do is whine on the Internet, so here it goes.The more I use the thing the less I like it.",all i can do is whine on the internet so here it goes the more i use the thing the less i like it,0,Negative,-0.0717,disgust,"disgust, sadness",0,0,1,0,0,1,0,0
+Great charger.,great charger,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+This is essentially a communications tool that does not communicate.,this is essentially a communications tool that does not communicate,0,Neutral,0.0,trust,trust,0,0,0,0,0,0,0,2
+Works like a charm; it work the same as the one I got with the phone.,works like a charm it work the same as the one i got with the phone,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+"I still maintain that monkeys shouldn't make headphones, we just obviously don't share enough DNA to copy the design over to humans.",i still maintain that monkeys shouldn't make headphones we just obviously don't share enough dna to copy the design over to humans,0,Negative,-0.2235,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Great Value.,great value,1,Positive,0.7579,No dominant emotion,,0,0,0,0,0,0,0,0
+Doesn't work at all.. I bougth it for my L7c and its not working.,doesn't work at all i bougth it for my l c and its not working,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"The look of it is very sharp and the screen is nice and clear, with great graphics.",the look of it is very sharp and the screen is nice and clear with great graphics,1,Positive,0.8591,No dominant emotion,,0,0,0,0,0,0,0,0
+doesn't last long.,doesn't last long,0,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+One thing I hate is the mode set button at the side.,one thing i hate is the mode set button at the side,0,Negative,-0.5719,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+EXCELLENT SERVICE!!!!!!!!.,excellent service,1,Positive,0.7067,joy,"joy, trust",0,0,0,0,1,0,0,1
+Thank you for wasting my money.,thank you for wasting my money,0,Negative,-0.0516,anger,"anger, anticipation, disgust, fear, joy, sadness, surprise, trust",1,1,1,1,1,1,1,1
+How can that be?The audio quality is poor.,how can that be the audio quality is poor,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+The iGo chargers and tips are really great.,the igo chargers and tips are really great,1,Positive,0.659,No dominant emotion,,0,0,0,0,0,0,0,0
+The file browser offers all the options that one needs.Handsfree is great.,the file browser offers all the options that one needs handsfree is great,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Superb Phone on a Great Network.,superb phone on a great network,1,Positive,0.8481,anticipation,anticipation,0,1,0,0,0,0,0,0
+"I connected my wife's bluetooth,(Motorola HS850) to my phone and it worked like a charm whether the phone was in my pocket or the case.",i connected my wife's bluetooth motorola hs to my phone and it worked like a charm whether the phone was in my pocket or the case,1,Positive,0.6369,fear,"fear, sadness",0,0,0,1,0,1,0,0
+"I put the latest OS on it (v1.15g), and it now likes to slow to a crawl and lock up every once in a while.",i put the latest os on it v g and it now likes to slow to a crawl and lock up every once in a while,0,Positive,0.4215,disgust,disgust,0,0,1,0,0,0,0,0
+It only recognizes the Phone as its storage device.,it only recognizes the phone as its storage device,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"If you like a loud buzzing to override all your conversations, then this phone is for you!",if you like a loud buzzing to override all your conversations then this phone is for you,0,Positive,0.4199,No dominant emotion,,0,0,0,0,0,0,0,0
+Don't buy this product.,don't buy this product,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I've had this bluetoooth headset for some time now and still not comfortable with the way it fits on the ear.,i've had this bluetoooth headset for some time now and still not comfortable with the way it fits on the ear,0,Negative,-0.4023,anticipation,anticipation,0,1,0,0,0,0,0,0
+The sound quality is good and functionality is awesome.,the sound quality is good and functionality is awesome,1,Positive,0.7906,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"I have this phone and it is a thorn in my side, I really abhor it.",i have this phone and it is a thorn in my side i really abhor it,0,Negative,-0.5095,anger,"anger, disgust, fear",1,0,1,1,0,0,0,0
+I recently had problems where I could not stay connected for more than 10 minutes before being disconnected.,i recently had problems where i could not stay connected for more than minutes before being disconnected,0,Negative,-0.4019,sadness,"fear, sadness",0,0,0,1,0,2,0,0
+Incredible!.,incredible,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Design Flaw?.,design flaw,0,Neutral,0.0,sadness,sadness,0,0,0,0,0,1,0,0
+Great phone!.,great phone,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+Waste of 13 bucks.,waste of bucks,0,Negative,-0.4215,disgust,"disgust, fear, surprise",0,0,1,1,0,0,1,0
+"But when I check voice mail at night, the keypad backlight turns off a few seconds into the first message, and then I'm lost.",but when i check voice mail at night the keypad backlight turns off a few seconds into the first message and then i'm lost,0,Negative,-0.4497,anticipation,"anticipation, sadness",0,1,0,0,0,1,0,0
+The replacement died in a few weeks.,the replacement died in a few weeks,0,Negative,-0.5574,No dominant emotion,,0,0,0,0,0,0,0,0
+Any ring tone..Overall good phone to buy..,any ring tone overall good phone to buy,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Lately they have been extremely nice and helpful on the phone.,lately they have been extremely nice and helpful on the phone,1,Positive,0.7316,joy,"joy, trust",0,0,0,0,1,0,0,1
+I have had problems wit hit dropping signal and more.,i have had problems wit hit dropping signal and more,0,Negative,-0.4019,anger,"anger, fear, sadness",1,0,0,1,0,1,0,0
+Not impressed.,not impressed,0,Negative,-0.3724,No dominant emotion,,0,0,0,0,0,0,0,0
+"Light weight, I hardly notice it is there.",light weight i hardly notice it is there,1,Neutral,0.0,anticipation,"anticipation, disgust, fear, joy, sadness, surprise, trust",0,1,1,1,1,1,1,1
+You'll love how thin it is.,you'll love how thin it is,1,Positive,0.6369,joy,joy,0,0,0,0,1,0,0,0
+Bad Choice.,bad choice,0,Negative,-0.5423,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+The pleather case doesn't fit.,the pleather case doesn't fit,0,Negative,-0.2755,fear,"fear, sadness",0,0,0,1,0,1,0,0
+"useless phone, simply deaf.",useless phone simply deaf,0,Negative,-0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+"The color is even prettier than I thought it would be, and the graphics are incredibly sharp.",the color is even prettier than i thought it would be and the graphics are incredibly sharp,1,Positive,0.4767,anticipation,anticipation,0,1,0,0,0,0,0,0
+All in all I think it was a good investment.,all in all i think it was a good investment,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+It makes very strange ticking noises before it ends the call.,it makes very strange ticking noises before it ends the call,0,Negative,-0.2716,No dominant emotion,,0,0,0,0,0,0,0,0
+The best electronics of the available FM Transmitters.,the best electronics of the available fm transmitters,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+Battery lasts only a few hours.,battery lasts only a few hours,0,Neutral,0.0,anger,anger,1,0,0,0,0,0,0,0
+"great headset, very impressed - H500.",great headset very impressed h,1,Positive,0.8173,No dominant emotion,,0,0,0,0,0,0,0,0
+"The ""1.2"" mega pixel camera, being a part of a phone, is reasonably good7.",the mega pixel camera being a part of a phone is reasonably good,1,Neutral,0.0,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+I've had this for nearly 2 years and it has worked great for me.,i've had this for nearly years and it has worked great for me,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Good transmit audio.,good transmit audio,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+We are sending it back.,we are sending it back,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I did not bother contacting the company for few dollar product but I learned the lesson that I should not have bought this form online anyway.,i did not bother contacting the company for few dollar product but i learned the lesson that i should not have bought this form online anyway,0,Positive,0.1326,anticipation,"anticipation, trust",0,1,0,0,0,0,0,1
+"If you hate earbugs, avoid this phone by all means.",if you hate earbugs avoid this phone by all means,0,Negative,-0.7096,fear,"anger, disgust, fear, sadness",1,0,1,2,0,1,0,0
+Great price also!,great price also,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+"The range is very decent, I've been able to roam around my house with the phone in the living room with no reception/sound quality issues.",the range is very decent i've been able to roam around my house with the phone in the living room with no reception sound quality issues,1,Negative,-0.296,No dominant emotion,,0,0,0,0,0,0,0,0
+fast service.,fast service,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I would highly recommend this.,i would highly recommend this,1,Positive,0.4201,trust,trust,0,0,0,0,0,0,0,1
+I would recommend this.,i would recommend this,1,Positive,0.3612,trust,trust,0,0,0,0,0,0,0,1
+"I also didn't like the ""on"" button, it felt like it would crack with use.",i also didn't like the on button it felt like it would crack with use,0,Positive,0.1002,No dominant emotion,,0,0,0,0,0,0,0,0
+WORST PHONE EVER.,worst phone ever,0,Negative,-0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+I'm still infatuated with this phone.,i'm still infatuated with this phone,1,Positive,0.0516,No dominant emotion,,0,0,0,0,0,0,0,0
+Freezes frequently4.,freezes frequently,0,Neutral,-0.0258,No dominant emotion,,0,0,0,0,0,0,0,0
+It's kind of embarrassing to use because of how it looks and mostly it's embarrassing how child-like the company is.,it's kind of embarrassing to use because of how it looks and mostly it's embarrassing how child like the company is,0,Negative,-0.6697,joy,"anticipation, joy, trust",0,1,0,0,2,0,0,1
+"Simple, lightweight and great fit.",simple lightweight and great fit,1,Positive,0.765,No dominant emotion,,0,0,0,0,0,0,0,0
+"All in all, I'd expected a better consumer experience from Motorola.",all in all i'd expected a better consumer experience from motorola,0,Positive,0.4404,anticipation,anticipation,0,1,0,0,0,0,0,0
+There's a horrible tick sound in the background on all my calls that I have never experienced before.,there's a horrible tick sound in the background on all my calls that i have never experienced before,0,Negative,-0.5423,anger,"anger, disgust, fear, trust",1,0,1,1,0,0,0,1
+These are certainly very comfortable and functionality is decent.,these are certainly very comfortable and functionality is decent,1,Positive,0.7178,No dominant emotion,,0,0,0,0,0,0,0,0
+I usually don't like headbands but this one is very lightweight & doesn't mess up my hair.,i usually don't like headbands but this one is very lightweight doesn't mess up my hair,1,Positive,0.2755,disgust,disgust,0,0,1,0,0,0,0,0
+I'm a bit disappointed.,i'm a bit disappointed,0,Negative,-0.4767,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+"I have had this phone for over a year now, and I will tell you, its not that great.",i have had this phone for over a year now and i will tell you its not that great,0,Negative,-0.5096,No dominant emotion,,0,0,0,0,0,0,0,0
+I ordered this for sony Ericsson W810i but I think it only worked once (thats when I first used it).,i ordered this for sony ericsson w i but i think it only worked once thats when i first used it,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The battery is completely useless to me.,the battery is completely useless to me,0,Negative,-0.4754,anger,anger,1,0,0,0,0,0,0,0
+What a big waste of time.,what a big waste of time,0,Negative,-0.4215,anticipation,"anticipation, disgust",0,1,1,0,0,0,0,0
+Don't waste your $$$ on this one.,don't waste your on this one,0,Positive,0.3252,disgust,disgust,0,0,1,0,0,0,0,0
+Great sound and service.,great sound and service,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Really pleased with this product so far.,really pleased with this product so far,1,Positive,0.4927,joy,joy,0,0,0,0,1,0,0,0
+One of my favorite purchases ever.,one of my favorite purchases ever,1,Positive,0.4588,joy,"joy, trust",0,0,0,0,1,0,0,1
+best bluetooth on the market.,best bluetooth on the market,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+Authentic leather with nice shine and comfort .I recommend you this case !!,authentic leather with nice shine and comfort i recommend you this case,1,Positive,0.8118,trust,"anticipation, fear, joy, sadness, trust",0,1,0,1,2,1,0,3
+I was very excited to get this headset because I thought it was really cute.,i was very excited to get this headset because i thought it was really cute,1,Positive,0.7172,anticipation,"anticipation, joy, surprise, trust",0,2,0,0,1,0,1,1
+Do not make the same mistake as me.,do not make the same mistake as me,0,Negative,-0.34,sadness,sadness,0,0,0,0,0,1,0,0
+Big Disappointment with calendar sync.,big disappointment with calendar sync,0,Negative,-0.5106,disgust,"disgust, sadness",0,0,1,0,0,1,0,0
+the phone was unusable and was not new.,the phone was unusable and was not new,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Worst Customer Service Ever.,worst customer service ever,0,Negative,-0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+"No additional ear gels provided, and no instructions whatsoever.",no additional ear gels provided and no instructions whatsoever,0,Negative,-0.5267,trust,trust,0,0,0,0,0,0,0,1
+It defeats the purpose of a bluetooth headset.,it defeats the purpose of a bluetooth headset,0,Negative,-0.3182,No dominant emotion,,0,0,0,0,0,0,0,0
+Worth every penny.,worth every penny,1,Positive,0.2263,No dominant emotion,,0,0,0,0,0,0,0,0
+Excellent wallet type phone case.,excellent wallet type phone case,1,Positive,0.5719,fear,"fear, joy, sadness, trust",0,0,0,1,1,1,0,1
+Nice headphones for the price and they work great!,nice headphones for the price and they work great,1,Positive,0.8016,No dominant emotion,,0,0,0,0,0,0,0,0
+Internet is excrutiatingly slow.,internet is excrutiatingly slow,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"It is very comfortable to wear as well, which is probably the most important aspect about using a case.",it is very comfortable to wear as well which is probably the most important aspect about using a case,1,Positive,0.7774,trust,"fear, sadness, trust",0,0,0,1,0,1,0,2
+"It's fits like a glove and is strong, secure, and durable.",it's fits like a glove and is strong secure and durable,1,Positive,0.802,trust,trust,0,0,0,0,0,0,0,1
+O my gosh the best phone I have ever had.,o my gosh the best phone i have ever had,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+It's very attractive and appears to be of good quality.,it's very attractive and appears to be of good quality,1,Positive,0.7264,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+I love all the features and form factor.,i love all the features and form factor,1,Positive,0.6369,joy,joy,0,0,0,0,1,0,0,0
+This product had a strong rubber/petroleum smell that was unbearable after a while and caused me to return it,this product had a strong rubber petroleum smell that was unbearable after a while and caused me to return it,0,Positive,0.5106,disgust,"anger, disgust, sadness",1,0,3,0,0,1,0,0
+poor quality and service.,poor quality and service,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+"The cable looks so thin and flimsy, it is scary.",the cable looks so thin and flimsy it is scary,0,Negative,-0.4939,surprise,surprise,0,0,0,0,0,0,1,0
+Great Earpiece.,great earpiece,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Excellent hands free tool.,excellent hands free tool,1,Positive,0.7906,joy,"joy, trust",0,0,0,0,1,0,0,1
+Great for using with your home stereo.,great for using with your home stereo,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Good product - incredible value.,good product incredible value,1,Positive,0.6801,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Only had this a month but it's worked flawlessly so far.,only had this a month but it's worked flawlessly so far,1,Positive,0.296,No dominant emotion,,0,0,0,0,0,0,0,0
+Works great.,works great,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Absolutel junk.,absolutel junk,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+THAT one didn't work either.,that one didn't work either,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Battery life is real good.,battery life is real good,1,Positive,0.4404,trust,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,2
+Returned 8 hours later.,returned hours later,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+It's a great item.,it's a great item,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Don't waste your money!.,don't waste your money,0,Positive,0.3867,anger,"anger, anticipation, disgust, joy, surprise, trust",1,1,1,0,1,0,1,1
+Love this headset!,love this headset,1,Positive,0.6696,joy,joy,0,0,0,0,1,0,0,0
+"Not only will it drain your player, but may also potentially fry it.",not only will it drain your player but may also potentially fry it,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Worked perfectly!,worked perfectly,1,Positive,0.6696,No dominant emotion,,0,0,0,0,0,0,0,0
+Unreliable - I'm giving up.,unreliable i'm giving up,0,Positive,0.34,trust,trust,0,0,0,0,0,0,0,1
+I gave it 5 stars because of the sound quality.,i gave it stars because of the sound quality,1,Neutral,0.0,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Avoid this one if you can.,avoid this one if you can,0,Negative,-0.296,fear,fear,0,0,0,1,0,0,0,0
+Reversible plug works great.,reversible plug works great,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+I wasted my little money with this earpiece.,i wasted my little money with this earpiece,0,Negative,-0.4939,anger,"anger, anticipation, disgust, joy, surprise, trust",2,1,1,0,1,0,1,1
+Very good phone.,very good phone,1,Positive,0.4927,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"Best of all is the rotating feature, very helpful.",best of all is the rotating feature very helpful,1,Positive,0.807,joy,"joy, trust",0,0,0,0,1,0,0,1
+Comfort for our whole family.,comfort for our whole family,1,Positive,0.3612,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+"Good product, good seller.",good product good seller,1,Positive,0.7003,anticipation,"anticipation, joy, surprise, trust",0,2,0,0,2,0,2,2
+I love this bluetooth!,i love this bluetooth,1,Positive,0.6696,joy,joy,0,0,0,0,1,0,0,0
+"First of all, it doesn't wear well.",first of all it doesn't wear well,0,Negative,-0.2057,trust,trust,0,0,0,0,0,0,0,1
+I am very impressed with this headset from Plantronics.,i am very impressed with this headset from plantronics,1,Positive,0.5256,No dominant emotion,,0,0,0,0,0,0,0,0
+I got it because it was so small and adorable.,i got it because it was so small and adorable,1,Positive,0.5367,joy,joy,0,0,0,0,1,0,0,0
+Great phone!.,great phone,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+I wouldn't recommend buying this product.,i wouldn't recommend buying this product,0,Negative,-0.2755,trust,trust,0,0,0,0,0,0,0,1
+Piece of Junk.,piece of junk,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Poorly contstruct hinge.,poorly contstruct hinge,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"This item is great, installed it, let it charged up overnite and it has been working good every since with no problems",this item is great installed it let it charged up overnite and it has been working good every since with no problems,1,Positive,0.8155,anticipation,"anticipation, fear, joy, sadness, surprise, trust",0,1,0,1,1,1,1,1
+Great Phone.,great phone,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Don't buy it.,don't buy it,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Excellent Phone.,excellent phone,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+DO NOT PURCHASE THIS PHONE.,do not purchase this phone,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The voice recognition thru the handset is excellent.,the voice recognition thru the handset is excellent,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+This is hands down the best phone I've ever had.,this is hands down the best phone i've ever had,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+"Works great, when my cat attacked the phone he scratched the protective strip instead of destroying the screen.",works great when my cat attacked the phone he scratched the protective strip instead of destroying the screen,1,Negative,-0.3612,sadness,"anger, fear, sadness",1,0,0,1,0,2,0,0
+This one works and was priced right.,this one works and was priced right,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Customer service was terrible.,customer service was terrible,0,Negative,-0.4767,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Battery life still not long enough in Motorola Razor V3i.,battery life still not long enough in motorola razor v i,0,Neutral,0.0,anger,"anger, anticipation, fear",1,1,0,1,0,0,0,0
+Sending it back.,sending it back,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Now I know that I made a wise decision.,now i know that i made a wise decision,1,Positive,0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+Someone shouldve invented this sooner.,someone shouldve invented this sooner,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Good price.,good price,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Everything worked on the first try.The device was certainly engineered in a clever way and the construction feels good.,everything worked on the first try the device was certainly engineered in a clever way and the construction feels good,1,Positive,0.8074,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+I received it quickly and it works great!!,i received it quickly and it works great,1,Positive,0.6892,No dominant emotion,,0,0,0,0,0,0,0,0
+Has been working great.,has been working great,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+"As many people complained, I found this headset's microphone was very weak.",as many people complained i found this headset's microphone was very weak,0,Negative,-0.7089,joy,"joy, trust",0,0,0,0,1,0,0,1
+My 5-year old Nokia 2160 from Tracfone holds the charge a lot better than this.,my year old nokia from tracfone holds the charge a lot better than this,0,Positive,0.4404,No dominant emotion,,0,0,0,0,0,0,0,0
+They do not care about the consumer one bit.,they do not care about the consumer one bit,0,Negative,-0.3875,No dominant emotion,,0,0,0,0,0,0,0,0
+"This is a good battery, and it got here really fast.",this is a good battery and it got here really fast,1,Positive,0.4404,anger,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,1
+The instruction manual is lacking.,the instruction manual is lacking,0,Neutral,0.0,trust,trust,0,0,0,0,0,0,0,2
+Also its slim enough to fit into my alarm clock docking station without removing the case.,also its slim enough to fit into my alarm clock docking station without removing the case,1,Neutral,0.0258,fear,"anticipation, fear, sadness, surprise",0,1,0,2,0,1,1,0
+Phone now holds charge like it did when it was new.,phone now holds charge like it did when it was new,1,Positive,0.3612,No dominant emotion,,0,0,0,0,0,0,0,0
+The battery is unreliable as well as the service use antena.,the battery is unreliable as well as the service use antena,0,Positive,0.2732,anger,"anger, trust",1,0,0,0,0,0,0,1
+It's uncomfortable and the sound quality is quite poor compared with the phone (Razr) or with my previous wired headset (that plugged into an LG).,it's uncomfortable and the sound quality is quite poor compared with the phone razr or with my previous wired headset that plugged into an lg,0,Negative,-0.7178,No dominant emotion,,0,0,0,0,0,0,0,0
+We have gotten a lot of compliments on it.,we have gotten a lot of compliments on it,1,Positive,0.4019,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+This is definitely a must have if your state does not allow cell phone usage while driving.,this is definitely a must have if your state does not allow cell phone usage while driving,1,Positive,0.2579,No dominant emotion,,0,0,0,0,0,0,0,0
+I want my money back.,i want my money back,0,Positive,0.0772,anger,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,1
+I love this device.,i love this device,1,Positive,0.6369,joy,joy,0,0,0,0,1,0,0,0
+I am also very happy with the price.,i am also very happy with the price,1,Positive,0.6115,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+I ordered this product first and was unhappy with it immediately.,i ordered this product first and was unhappy with it immediately,0,Negative,-0.4215,anger,"anger, anticipation, disgust, sadness",1,1,1,0,0,1,0,0
+The Ngage is still lacking in earbuds.,the ngage is still lacking in earbuds,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I was able to do voice dialing in the car with no problem.,i was able to do voice dialing in the car with no problem,1,Positive,0.3089,fear,"fear, sadness",0,0,0,1,0,1,0,0
+"I have 2-3 bars on my cell phone when I am home, but you cant not hear anything.",i have bars on my cell phone when i am home but you cant not hear anything,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"good item, low price.",good item low price,1,Positive,0.2023,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"However-the riingtones are not the best, and neither are the games.",however the riingtones are not the best and neither are the games,0,Negative,-0.5216,No dominant emotion,,0,0,0,0,0,0,0,0
+The plug did not work very well.,the plug did not work very well,0,Negative,-0.2572,No dominant emotion,,0,0,0,0,0,0,0,0
+AMAZON SUCKS.,amazon sucks,0,Negative,-0.2023,No dominant emotion,,0,0,0,0,0,0,0,0
+Rip off---- Over charge shipping.,rip off over charge shipping,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+VERY comfortable.,very comfortable,1,Positive,0.6515,No dominant emotion,,0,0,0,0,0,0,0,0
+The battery is working well as a replacement for the original that came with the phone over 2 years ago.,the battery is working well as a replacement for the original that came with the phone over years ago,1,Positive,0.5267,anger,anger,1,0,0,0,0,0,0,0
+The reception is excellent!,the reception is excellent,1,Positive,0.6114,joy,"joy, trust",0,0,0,0,1,0,0,1
+"It fits comfortably in either ear, the sound is clear and loud, and the charge lasts a couple of days.",it fits comfortably in either ear the sound is clear and loud and the charge lasts a couple of days,1,Positive,0.6597,No dominant emotion,,0,0,0,0,0,0,0,0
+"very clear, quality sound and you don't have to mess with the sound on your iPod since you have the sound buttons on the headset.",very clear quality sound and you don't have to mess with the sound on your ipod since you have the sound buttons on the headset,1,Positive,0.6128,disgust,disgust,0,0,1,0,0,0,0,0
+1. long lasting battery (you don't have to recharge it as frequentyly as some of the flip phones)2.,long lasting battery you don't have to recharge it as frequentyly as some of the flip phones,0,Neutral,0.0,anger,"anger, anticipation",1,1,0,0,0,0,0,0
+Obviously there is a problem with the adhesive.,obviously there is a problem with the adhesive,0,Negative,-0.4019,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Very disappointing.,very disappointing,0,Negative,-0.5413,sadness,sadness,0,0,0,0,0,1,0,0
+"It was an inexpensive piece, but I would still have expected better quality.",it was an inexpensive piece but i would still have expected better quality,0,Positive,0.5927,anticipation,anticipation,0,1,0,0,0,0,0,0
+It is practically useless and did not add any kind of boost to my reception after I bought it.,it is practically useless and did not add any kind of boost to my reception after i bought it,0,Negative,-0.101,joy,"joy, trust",0,0,0,0,1,0,0,1
+Excellent sound quality.,excellent sound quality,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+Was not happy.,was not happy,0,Negative,-0.4585,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+A PIECE OF JUNK THAT BROKE AFTER BEING ON MY PHONE FOR 2 DAYS!!!,a piece of junk that broke after being on my phone for days,0,Negative,-0.6607,fear,"fear, sadness",0,0,0,1,0,1,0,0
+New Battery works great in phone.,new battery works great in phone,1,Positive,0.6249,anger,anger,1,0,0,0,0,0,0,0
+Worst customer service.,worst customer service,0,Negative,-0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+"I've dropped my phone more times than I can say, even on concrete and my phone is still great (knock on wood!).",i've dropped my phone more times than i can say even on concrete and my phone is still great knock on wood,1,Positive,0.6588,anticipation,anticipation,0,1,0,0,0,0,0,0
+Reception is terrible and full of static.,reception is terrible and full of static,0,Negative,-0.4767,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Good audio quality.,good audio quality,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+This little device has transformed my organizational capability and made my life a whole lot easier.,this little device has transformed my organizational capability and made my life a whole lot easier,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+"I was sitting in my vehicle, with the cradle on my belt, and the headset lost signal.",i was sitting in my vehicle with the cradle on my belt and the headset lost signal,0,Negative,-0.3182,anger,"anger, anticipation, fear, joy, sadness, trust",1,1,0,1,1,1,0,1
+Were JERKS on the phone.,were jerks on the phone,0,Negative,-0.4278,anger,"anger, surprise",1,0,0,0,0,0,1,0
+Works like a charm.. Works as advertised.,works like a charm works as advertised,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+"Comfortable, Nice Range, Good Battery Life.",comfortable nice range good battery life,1,Positive,0.8402,anger,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,1
+Their network coverage in Los Angeles is horrible.,their network coverage in los angeles is horrible,0,Negative,-0.5423,anger,"anger, anticipation, disgust, fear",1,1,1,1,0,0,0,0
+Excellent starter wireless headset.,excellent starter wireless headset,0,Positive,0.5719,anger,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,1
+"The loudspeaker option is great, the bumpers with the lights is very ... appealing.",the loudspeaker option is great the bumpers with the lights is very appealing,0,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+The only thing that I think could improve is the sound leaks out from the headset.,the only thing that i think could improve is the sound leaks out from the headset,0,Positive,0.4404,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+"First off the reception sucks, I have never had more than 2 bars, ever.",first off the reception sucks i have never had more than bars ever,0,Negative,-0.3612,No dominant emotion,,0,0,0,0,0,0,0,0
+The phone gets EXTREMELY HOT!,the phone gets extremely hot,0,Neutral,0.0,anger,anger,1,0,0,0,0,0,0,0
+"The microphone also works well, but (according to people I have called) it applifies everything.",the microphone also works well but according to people i have called it applifies everything,1,Positive,0.1406,No dominant emotion,,0,0,0,0,0,0,0,0
+Nice design and quality.,nice design and quality,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+"Also, if your phone is dropped, this case is not going to save it, specially when dropped face down.",also if your phone is dropped this case is not going to save it specially when dropped face down,0,Negative,-0.3875,fear,"fear, joy, sadness, trust",0,0,0,1,1,1,0,1
+"It is light, easy to use, and has very clear reception and transmission.",it is light easy to use and has very clear reception and transmission,1,Positive,0.6997,No dominant emotion,,0,0,0,0,0,0,0,0
+"bad fit, way too big.",bad fit way too big,0,Negative,-0.25,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+It definitely was not as good as my S11.,it definitely was not as good as my s,1,Positive,0.0757,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+awesome device.,awesome device,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Waste of money.,waste of money,0,Negative,-0.4215,anger,"anger, anticipation, disgust, joy, surprise, trust",1,1,1,0,1,0,1,1
+"I had ordered a motorola data cable, got a very well finished and working product.",i had ordered a motorola data cable got a very well finished and working product,1,Positive,0.3384,surprise,surprise,0,0,0,0,0,0,1,0
+Love This Phone.,love this phone,1,Positive,0.6369,joy,joy,0,0,0,0,1,0,0,0
+I was looking for this headset for a long time and now that I've got it I couldn't be happier.,i was looking for this headset for a long time and now that i've got it i couldn't be happier,1,Negative,-0.4168,anticipation,anticipation,0,2,0,0,0,0,0,0
+"I'll be drivng along, and my headset starts ringing for no reason.",i'll be drivng along and my headset starts ringing for no reason,0,Negative,-0.296,anticipation,anticipation,0,1,0,0,0,0,0,0
+Display is excellent and camera is as good as any from that year.,display is excellent and camera is as good as any from that year,1,Positive,0.765,joy,"anticipation, joy, surprise, trust",0,1,0,0,2,0,1,2
+Battery life is also great!,battery life is also great,1,Positive,0.6588,anger,anger,1,0,0,0,0,0,0,0
+The worst phone I've ever had.... Only had it for a few months.,the worst phone i've ever had only had it for a few months,0,Negative,-0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Not a good item.. It worked for a while then started having problems in my auto reverse tape player.,not a good item it worked for a while then started having problems in my auto reverse tape player,0,Negative,-0.6256,anticipation,"anticipation, fear, joy, sadness, surprise, trust",0,1,0,1,1,1,1,1
+This is so embarassing and also my ears hurt if I try to push the ear plug into my ear.,this is so embarassing and also my ears hurt if i try to push the ear plug into my ear,0,Negative,-0.5267,anger,"anger, fear, sadness",1,0,0,1,0,1,0,0
+Protects the phone on all sides.,protects the phone on all sides,1,Positive,0.3182,No dominant emotion,,0,0,0,0,0,0,0,0
+This is a VERY average phone with bad battery life that operates on a weak network.,this is a very average phone with bad battery life that operates on a weak network,0,Negative,-0.7506,anger,"anger, anticipation, disgust, fear, sadness",2,1,1,1,0,1,0,0
+"Clear Skype Calls, Long Battery Life, Long Range.",clear skype calls long battery life long range,1,Positive,0.3818,anticipation,"anger, anticipation",1,2,0,0,0,0,0,0
+Soyo technology sucks.,soyo technology sucks,0,Negative,-0.3612,No dominant emotion,,0,0,0,0,0,0,0,0
+Great Hands Free Device.,great hands free device,1,Positive,0.8126,No dominant emotion,,0,0,0,0,0,0,0,0
+"you can even take self portraits with the outside (exterior) display, very cool.",you can even take self portraits with the outside exterior display very cool,1,Positive,0.3804,No dominant emotion,,0,0,0,0,0,0,0,0
+Same problem as others have mentioned.,same problem as others have mentioned,0,Negative,-0.4019,fear,"fear, sadness",0,0,0,1,0,1,0,0
+After trying many many handsfree gadgets this is the one that finally works well.,after trying many many handsfree gadgets this is the one that finally works well,1,Positive,0.2732,anticipation,"anticipation, disgust, joy, surprise, trust",0,1,1,0,1,0,1,1
+Magical Help.,magical help,1,Positive,0.4019,anticipation,"anticipation, joy, surprise",0,1,0,0,1,0,1,0
+The worst piece of crap ever along with the Verizon customer service.,the worst piece of crap ever along with the verizon customer service,0,Negative,-0.7717,disgust,disgust,0,0,1,0,0,0,0,0
+Poor sound quality.,poor sound quality,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+The best phone in market :).,the best phone in market,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+It worked very well.,it worked very well,1,Positive,0.3384,No dominant emotion,,0,0,0,0,0,0,0,0
+The company shipped my product very promptly and it works well.,the company shipped my product very promptly and it works well,1,Positive,0.2732,No dominant emotion,,0,0,0,0,0,0,0,0
+Exactly what I wanted.,exactly what i wanted,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The picture resolution is far below what other comparably-priced phones are offering today.,the picture resolution is far below what other comparably priced phones are offering today,0,Neutral,0.0,trust,trust,0,0,0,0,0,0,0,1
+This is a great deal.,this is a great deal,1,Positive,0.6249,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"Excellent product, I am very satisfied with the purchase.",excellent product i am very satisfied with the purchase,1,Positive,0.7778,joy,"joy, trust",0,0,0,0,2,0,0,1
+I highly recommend these and encourage people to give them a try.,i highly recommend these and encourage people to give them a try,1,Positive,0.7264,trust,"joy, trust",0,0,0,0,1,0,0,2
+Better than you'd expect.,better than you'd expect,1,Positive,0.4404,anticipation,"anticipation, surprise, trust",0,1,0,0,0,0,1,1
+"Using all earpieces, left or right, this thing will not stay on my ear.",using all earpieces left or right this thing will not stay on my ear,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Great product and price.,great product and price,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+"Sounds good reasonably priced and effective, Its that simple !",sounds good reasonably priced and effective its that simple,1,Positive,0.7424,trust,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,2
+Still Waiting...... I'm sure this item would work well.. if I ever recieve it!,still waiting i'm sure this item would work well if i ever recieve it,0,Positive,0.5707,No dominant emotion,,0,0,0,0,0,0,0,0
+what a disappointment,what a disappointment,0,Negative,-0.5106,disgust,"disgust, sadness",0,0,1,0,0,1,0,0
+Very prompt service.,very prompt service,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Excellent product for the price.,excellent product for the price,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+Very pleased with this headset.,very pleased with this headset,1,Positive,0.4927,joy,joy,0,0,0,0,1,0,0,0
+don't waste your money and time.,don't waste your money and time,0,Positive,0.3252,anticipation,"anger, anticipation, disgust, joy, surprise, trust",1,2,1,0,1,0,1,1
+I especially love the long battery life.,i especially love the long battery life,1,Positive,0.6697,anger,"anger, anticipation, joy",1,1,0,0,1,0,0,0
+"It's so stupid to have to keep buying new chargers, car chargers, cradles, headphones and car kits every time a new phone comes out.",it's so stupid to have to keep buying new chargers car chargers cradles headphones and car kits every time a new phone comes out,0,Negative,-0.5709,anticipation,"anticipation, joy, trust",0,2,0,0,1,0,0,1
+Works great.,works great,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Plantronics Bluetooth Excelent Buy.,plantronics bluetooth excelent buy,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I came over from Verizon because cingulair has nicer cell phones.... the first thing I noticed was the really bad service.,i came over from verizon because cingulair has nicer cell phones the first thing i noticed was the really bad service,0,Negative,-0.2247,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+I'll be looking for a new earpiece.,i'll be looking for a new earpiece,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I highly recommend this device to everyone!,i highly recommend this device to everyone,1,Positive,0.474,trust,trust,0,0,0,0,0,0,0,1
+Jawbone Era is awesome too!,jawbone era is awesome too,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+We received a WHITE colored battery that goes DEAD after a couple hoursTHe original used to last a week - but still lasts longer than thereplacement,we received a white colored battery that goes dead after a couple hoursthe original used to last a week but still lasts longer than thereplacement,0,Negative,-0.3327,anger,"anger, anticipation, joy, trust",1,1,0,0,1,0,0,1
+After a year the battery went completely dead on my headset.,after a year the battery went completely dead on my headset,0,Negative,-0.6801,anger,anger,1,0,0,0,0,0,0,0
+"I have used several phone in two years, but this one is the best.",i have used several phone in two years but this one is the best,1,Positive,0.7783,No dominant emotion,,0,0,0,0,0,0,0,0
+An Awesome New Look For Fall 2000!.,an awesome new look for fall,1,Positive,0.6588,sadness,sadness,0,0,0,0,0,1,0,0
+This is the first phone I've had that has been so cheaply made.,this is the first phone i've had that has been so cheaply made,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Att is not clear, sound is very distorted and you have to yell when you talk.",att is not clear sound is very distorted and you have to yell when you talk,0,Negative,-0.6342,anger,"anger, disgust, fear, surprise",1,0,1,1,0,0,1,0
+The plastic breaks really easy on this clip.,the plastic breaks really easy on this clip,0,Positive,0.4927,surprise,surprise,0,0,0,0,0,0,1,0
+Price is good too.,price is good too,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Don't make the same mistake I did.,don't make the same mistake i did,0,Negative,-0.34,sadness,sadness,0,0,0,0,0,1,0,0
+Oh and I forgot to also mention the weird color effect it has on your phone.,oh and i forgot to also mention the weird color effect it has on your phone,0,Negative,-0.1779,disgust,disgust,0,0,1,0,0,0,0,0
+I'm using it with an iriver SPINN (with case) and it fits fine.,i'm using it with an iriver spinn with case and it fits fine,1,Positive,0.2023,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Also the area where my unit broke).- I'm not too fond of the magnetic strap.,also the area where my unit broke i'm not too fond of the magnetic strap,0,Negative,-0.6377,fear,"fear, sadness",0,0,0,1,0,1,0,0
+"Overall, I am psyched to have a phone which has all my appointments and contacts in and gets great reception.",overall i am psyched to have a phone which has all my appointments and contacts in and gets great reception,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+"every thing on phone work perfectly, she like it.",every thing on phone work perfectly she like it,1,Positive,0.7717,No dominant emotion,,0,0,0,0,0,0,0,0
+"Another note about this phone's appearance is that it really looks rather bland, especially in the all black model.",another note about this phone's appearance is that it really looks rather bland especially in the all black model,0,Neutral,0.0,sadness,sadness,0,0,0,0,0,1,0,0
+IT'S REALLY EASY.,it's really easy,1,Positive,0.4927,No dominant emotion,,0,0,0,0,0,0,0,0
+My Sanyo has survived dozens of drops on blacktop without ill effect.,my sanyo has survived dozens of drops on blacktop without ill effect,1,Positive,0.684,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Fantastic earphones.,fantastic earphones,1,Positive,0.5574,No dominant emotion,,0,0,0,0,0,0,0,0
+It finds my cell phone right away when I enter the car.,it finds my cell phone right away when i enter the car,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Low Quality.,low quality,0,Negative,-0.2732,No dominant emotion,,0,0,0,0,0,0,0,0
+I highly recommend this modest priced cellular phone.,i highly recommend this modest priced cellular phone,1,Positive,0.4201,trust,trust,0,0,0,0,0,0,0,2
+But it does get better reception and clarity than any phone I've had before.,but it does get better reception and clarity than any phone i've had before,1,Positive,0.8126,No dominant emotion,,0,0,0,0,0,0,0,0
+Warning - Stay away.,warning stay away,0,Negative,-0.34,fear,fear,0,0,0,1,0,0,0,0
+I wish I could return the unit and get back my money.,i wish i could return the unit and get back my money,0,Positive,0.4019,anger,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,1
+Awsome Device Works Great!!.,awsome device works great,1,Positive,0.6892,No dominant emotion,,0,0,0,0,0,0,0,0
+I used to talk on it for 1 - 1 1/2 hours and the battery would be literally drained and dying.,i used to talk on it for hours and the battery would be literally drained and dying,0,Negative,-0.3612,anger,"anger, disgust, fear, sadness",2,0,1,1,0,1,0,0
+"If you don't find it, too bad, as again the unit comes with one earpad only.I would not recommend this to anyone.",if you don't find it too bad as again the unit comes with one earpad only i would not recommend this to anyone,0,Negative,-0.6818,anger,"anger, disgust, fear, sadness, trust",1,0,1,1,0,1,0,1
+Very Displeased.,very displeased,0,Negative,-0.4927,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+"I might have gotten a defect, but I would not risk buying it again because of the built quality alone.",i might have gotten a defect but i would not risk buying it again because of the built quality alone,0,Negative,-0.2451,anger,"anger, anticipation, fear",1,1,0,1,0,0,0,0
+They made this case too small and is very difficult to install.,they made this case too small and is very difficult to install,0,Negative,-0.4201,fear,"anticipation, fear, sadness",0,1,0,2,0,1,0,0
+Restored my phone to like new performance.,restored my phone to like new performance,1,Positive,0.5994,No dominant emotion,,0,0,0,0,0,0,0,0
+"I would recommend purchasing the Jabra JX-10 series 2 which works flawlessly with my Moto Q, go figure.",i would recommend purchasing the jabra jx series which works flawlessly with my moto q go figure,1,Positive,0.5106,trust,trust,0,0,0,0,0,0,0,2
+"I searched the Internet, and found this one to be the best value.",i searched the internet and found this one to be the best value,1,Positive,0.765,joy,"joy, trust",0,0,0,0,1,0,0,1
+Does not fit.,does not fit,0,Negative,-0.2755,No dominant emotion,,0,0,0,0,0,0,0,0
+Very happy with this product.,very happy with this product,1,Positive,0.6115,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+"The screen size is big, key pad lit well enough, and the camera quality is excellent for a camera phone.",the screen size is big key pad lit well enough and the camera quality is excellent for a camera phone,1,Positive,0.7003,joy,"joy, trust",0,0,0,0,1,0,0,1
+There's really nothing bad I can say about this headset.,there's really nothing bad i can say about this headset,0,Positive,0.4816,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+"i'm glad i found this product on amazon it is hard to find, it wasn't high priced.",i'm glad i found this product on amazon it is hard to find it wasn't high priced,1,Positive,0.5106,joy,"anticipation, joy, trust",0,1,0,0,2,0,0,1
+Portable and it works.,portable and it works,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"My colleague & I now get great reception.A little expensive, but performance is great.",my colleague i now get great reception a little expensive but performance is great,1,Positive,0.8481,No dominant emotion,,0,0,0,0,0,0,0,0
+I even fully charged it before I went to bed and turned off blue tooth and wi-fi and noticed that it only had 20 % left in the morning.,i even fully charged it before i went to bed and turned off blue tooth and wi fi and noticed that it only had left in the morning,0,Negative,-0.2716,sadness,"sadness, trust",0,0,0,0,0,1,0,1
+I've also had problems with the phone reading the memory card in which I always turn it on and then off again.,i've also had problems with the phone reading the memory card in which i always turn it on and then off again,0,Negative,-0.4019,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Not good when wearing a hat or sunglasses.,not good when wearing a hat or sunglasses,0,Negative,-0.3412,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Timely shipment and quality product.,timely shipment and quality product,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Nice solid keyboard.,nice solid keyboard,1,Positive,0.5267,No dominant emotion,,0,0,0,0,0,0,0,0
+Very well made and fits my Surefire GX2 perfectly.,very well made and fits my surefire gx perfectly,1,Positive,0.8221,No dominant emotion,,0,0,0,0,0,0,0,0
+Horrible phone.,horrible phone,0,Negative,-0.5423,anger,"anger, disgust, fear",1,0,1,1,0,0,0,0
+BT50 battery junk!.,bt battery junk,0,Neutral,0.0,anger,anger,1,0,0,0,0,0,0,0
+We would recommend these to others.,we would recommend these to others,1,Positive,0.3612,trust,trust,0,0,0,0,0,0,0,1
+Cant get the software to work with my computer.,cant get the software to work with my computer,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Disappointed!.,disappointed,0,Negative,-0.5255,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+poor voice clarity.,poor voice clarity,0,Negative,-0.1027,No dominant emotion,,0,0,0,0,0,0,0,0
+The battery works great!,the battery works great,1,Positive,0.6588,anger,anger,1,0,0,0,0,0,0,0
+No buyers remorse on this one!.,no buyers remorse on this one,0,Negative,-0.1724,sadness,sadness,0,0,0,0,0,1,0,0
+Very disappointed in AccessoryOne.,very disappointed in accessoryone,0,Negative,-0.5256,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+I find this inexcusable and so will probably be returning this phone and perhaps changing carriers.,i find this inexcusable and so will probably be returning this phone and perhaps changing carriers,0,Neutral,0.0,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+"Looks great and is strong.""",looks great and is strong,1,Positive,0.8126,No dominant emotion,,0,0,0,0,0,0,0,0
+"I have had TMobile service for 2 or 3 years now, and I am pretty happy with it.",i have had tmobile service for or years now and i am pretty happy with it,1,Positive,0.7845,anticipation,"anticipation, joy, trust",0,2,0,0,2,0,0,2
+The update procedure is difficult and cumbersome.,the update procedure is difficult and cumbersome,0,Negative,-0.3612,fear,"fear, sadness",0,0,0,2,0,1,0,0
+Disappointment.. I hate anything that goes in my ear.,disappointment i hate anything that goes in my ear,0,Negative,-0.7906,disgust,"anger, disgust, fear, sadness",1,0,2,1,0,2,0,0
+Great software for Motorolas.,great software for motorolas,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+The delivery was on time.,the delivery was on time,1,Neutral,0.0,anticipation,anticipation,0,2,0,0,0,0,0,0
+Very easy to use.,very easy to use,1,Positive,0.4927,No dominant emotion,,0,0,0,0,0,0,0,0
+"Uncomfortable In the Ear, Don't use with LG VX9900 (EnV).",uncomfortable in the ear don't use with lg vx env,0,Negative,-0.3818,No dominant emotion,,0,0,0,0,0,0,0,0
+The volume switch rocketed out of the unit to a destination unknown.,the volume switch rocketed out of the unit to a destination unknown,0,Neutral,0.0,anticipation,"anticipation, fear, joy, sadness, surprise",0,2,0,2,1,1,1,0
+"It holds a charge for a long time, is reasonably comfortable under long-wearing conditions and the quality of sound is tremendous.",it holds a charge for a long time is reasonably comfortable under long wearing conditions and the quality of sound is tremendous,1,Positive,0.5106,anticipation,anticipation,0,3,0,0,0,0,0,0
+I'd like to return it.,i'd like to return it,0,Positive,0.3612,No dominant emotion,,0,0,0,0,0,0,0,0
+The keyboard is really worthwhile in usefulness and is sturdy enough I don't expect any problems.,the keyboard is really worthwhile in usefulness and is sturdy enough i don't expect any problems,1,Positive,0.7517,anticipation,"anticipation, fear, sadness, surprise, trust",0,1,0,1,0,1,1,1
+"Verizon's bills, however, are difficult to understand even though their pricing plans are simple.",verizon's bills however are difficult to understand even though their pricing plans are simple,0,Negative,-0.3612,anticipation,"anticipation, fear",0,1,0,1,0,0,0,0
+"After charging overnight, these batteries work great.",after charging overnight these batteries work great,1,Positive,0.6249,anger,anger,1,0,0,0,0,0,0,0
+You won't regret it!,you won't regret it,1,Positive,0.3867,sadness,sadness,0,0,0,0,0,1,0,0
+I love this phone!.,i love this phone,1,Positive,0.6696,joy,joy,0,0,0,0,1,0,0,0
+A Disappointment.,a disappointment,0,Negative,-0.5106,disgust,"disgust, sadness",0,0,1,0,0,1,0,0
+Its not user friendly.,its not user friendly,0,Negative,-0.3875,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Unfortunately the ability to actually know you are receiving a call is a rather important feature and this phone is pitiful in that respect.,unfortunately the ability to actually know you are receiving a call is a rather important feature and this phone is pitiful in that respect,0,Positive,0.1531,anticipation,"anticipation, joy, surprise, trust",0,2,0,0,2,0,1,2
+"Then I exchanged for the same phone, even that had the same problem.",then i exchanged for the same phone even that had the same problem,0,Negative,-0.4019,fear,"fear, sadness",0,0,0,1,0,1,0,0
+This results in the phone being either stuck at max volume or mute.,this results in the phone being either stuck at max volume or mute,0,Negative,-0.25,anticipation,anticipation,0,1,0,0,0,0,0,0
+This PDA rocks.,this pda rocks,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"It is super charged up for use as a small hybrid palmtop/camera/cellphone, and excels in those roles.",it is super charged up for use as a small hybrid palmtop camera cellphone and excels in those roles,1,Positive,0.765,No dominant emotion,,0,0,0,0,0,0,0,0
+"I would definitely recommend the Jabra BT250v for those who are looking for comfort, clarity and a great price!",i would definitely recommend the jabra bt v for those who are looking for comfort clarity and a great price,1,Positive,0.9299,trust,"anticipation, joy, trust",0,1,0,0,1,0,0,2
+I had Verizon 2 years ago and really liked their service.,i had verizon years ago and really liked their service,1,Positive,0.4754,No dominant emotion,,0,0,0,0,0,0,0,0
+Pretty piece of junk.,pretty piece of junk,0,Positive,0.4939,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Plug was the wrong size.,plug was the wrong size,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+Works as described.,works as described,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Save your money.... I've had this item for 11 months now.,save your money i've had this item for months now,0,Positive,0.4939,joy,"anger, anticipation, joy, surprise, trust",1,1,0,0,2,0,1,2
+Bad Purchase.,bad purchase,0,Negative,-0.5423,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+WELL IM SATISFIED.,well im satisfied,1,Positive,0.5994,joy,joy,0,0,0,0,1,0,0,0
+"The bose noise cancelling is amazing, which is very important for a NYC commuter.",the bose noise cancelling is amazing which is very important for a nyc commuter,1,Positive,0.624,trust,trust,0,0,0,0,0,0,0,1
+This battery is an excellent bargain!,this battery is an excellent bargain,1,Positive,0.6996,trust,"anger, joy, trust",1,0,0,0,1,0,0,2
+Defective crap.,defective crap,0,Negative,-0.6705,disgust,disgust,0,0,2,0,0,0,0,0
+I would have given no star if I was able.,i would have given no star if i was able,0,Negative,-0.296,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+I wear glasses and it fits fine with them.,i wear glasses and it fits fine with them,1,Positive,0.2023,trust,trust,0,0,0,0,0,0,0,1
+"The sound quality for the device is unacceptable.Unless you are in a really quiet area, you almost hear nothing.",the sound quality for the device is unacceptable unless you are in a really quiet area you almost hear nothing,0,Neutral,0.0,sadness,sadness,0,0,0,0,0,2,0,0
+I would not recommend this item to anyone.,i would not recommend this item to anyone,0,Negative,-0.2755,trust,trust,0,0,0,0,0,0,0,1
+The holster that arrived did not match the photo in the ad.,the holster that arrived did not match the photo in the ad,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+great...no problems at all!.,great no problems at all,1,Negative,-0.4574,fear,"fear, sadness",0,0,0,1,0,1,0,0
+"As an earlier review noted, plug in this charger and nothing happens.",as an earlier review noted plug in this charger and nothing happens,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+This frog phone charm is adorable and very eye catching.,this frog phone charm is adorable and very eye catching,1,Positive,0.7096,joy,joy,0,0,0,0,1,0,0,0
+You never know if you pushed it hard enough or the right number of times for the function you want or not.,you never know if you pushed it hard enough or the right number of times for the function you want or not,0,Positive,0.0516,anticipation,anticipation,0,1,0,0,0,0,0,0
+The sound is clear and the people I talk to on it are amazed at the quality too.,the sound is clear and the people i talk to on it are amazed at the quality too,1,Positive,0.7003,No dominant emotion,,0,0,0,0,0,0,0,0
+I got the aluminum case for my new Palm VX and it worked really well--it has protected my handheld perfectly so far.,i got the aluminum case for my new palm vx and it worked really well it has protected my handheld perfectly so far,1,Positive,0.8107,fear,"fear, sadness, trust",0,0,0,1,0,1,0,1
+"very good product, well made.",very good product well made,1,Positive,0.6764,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Mobile Phone Tools are a must have.,mobile phone tools are a must have,1,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+I am very impressed with the job that Motorola did on the sturdiness of this phone.,i am very impressed with the job that motorola did on the sturdiness of this phone,1,Positive,0.5256,No dominant emotion,,0,0,0,0,0,0,0,0
+"I received my orders well within the shipping timeframe, everything was in good working order and overall, I am very excited to have this source.",i received my orders well within the shipping timeframe everything was in good working order and overall i am very excited to have this source,1,Positive,0.7713,anticipation,"anticipation, joy, surprise, trust",0,2,0,0,2,0,2,2
+The phone is sturdy and waterproof.,the phone is sturdy and waterproof,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I am not impressed with this and i would not recommend this item to anyone.,i am not impressed with this and i would not recommend this item to anyone,0,Negative,-0.5667,trust,trust,0,0,0,0,0,0,0,1
+My only complaint is the standard sound volume is a little low even when turned up to 5(of 5),my only complaint is the standard sound volume is a little low even when turned up to of,0,Negative,-0.4601,anger,anger,1,0,0,0,0,0,0,0
+Thanks again to Amazon for having the things I need for a good price!,thanks again to amazon for having the things i need for a good price,1,Positive,0.7777,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+I ended up sliding it on the edge of my pants or back pockets instead.,i ended up sliding it on the edge of my pants or back pockets instead,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I had to go to a store and bought a new NOKIA phone which is working great.,i had to go to a store and bought a new nokia phone which is working great,1,Positive,0.6249,anticipation,anticipation,0,1,0,0,0,0,0,0
+Works great!.,works great,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+REALLY UGLY.,really ugly,0,Negative,-0.5563,disgust,disgust,0,0,1,0,0,0,0,0
+"horrible, had to switch 3 times.",horrible had to switch times,0,Negative,-0.5423,anger,"anger, anticipation, disgust, fear",1,1,1,1,0,0,0,0
+The noise shield is incrediable.,the noise shield is incrediable,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+No real improvement.,no real improvement,0,Negative,-0.569,trust,"joy, trust",0,0,0,0,1,0,0,2
+Razr Battery - Good buy.,razr battery good buy,1,Positive,0.4404,anger,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,1
+Keep up the good work Amazon!!,keep up the good work amazon,1,Positive,0.6351,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+They refuse to refund or replace.,they refuse to refund or replace,0,Negative,-0.296,No dominant emotion,,0,0,0,0,0,0,0,0
+Unfortunately it's easy to accidentally activate them with the gentle-touch buttons if you accidentally touch the phone to your face while listening.,unfortunately it's easy to accidentally activate them with the gentle touch buttons if you accidentally touch the phone to your face while listening,0,Negative,-0.5106,surprise,surprise,0,0,0,0,0,0,2,0
+So I basically threw my money out the window for nothing.,so i basically threw my money out the window for nothing,0,Neutral,0.0,anger,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,1
+Great case and price!,great case and price,1,Positive,0.6588,fear,"fear, sadness",0,0,0,1,0,1,0,0
+All it took was one drop from about 6 inches above the kitchen counter and it was cracked.I am not impressed and I am not laughing.,all it took was one drop from about inches above the kitchen counter and it was cracked i am not impressed and i am not laughing,0,Negative,-0.7416,anger,"anger, fear, joy",1,0,0,1,1,0,0,0
+"Bluetooth range is good - a few days ago I left my phone in the trunk, got a call, and carried the conversation without a hitch.",bluetooth range is good a few days ago i left my phone in the trunk got a call and carried the conversation without a hitch,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"Small, sleek, impressive looking, practical setup with ample storage in place.",small sleek impressive looking practical setup with ample storage in place,1,Positive,0.5106,No dominant emotion,,0,0,0,0,0,0,0,0
+The eargels channel the sound directly into your ear and seem to increase the sound volume and clarity.,the eargels channel the sound directly into your ear and seem to increase the sound volume and clarity,1,Positive,0.6124,No dominant emotion,,0,0,0,0,0,0,0,0
+none of the new ones have ever quite worked properly.,none of the new ones have ever quite worked properly,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I am glad I purchased it.,i am glad i purchased it,1,Positive,0.4588,anticipation,"anticipation, joy",0,1,0,0,1,0,0,0
+I've missed numerous calls because of this reason.,i've missed numerous calls because of this reason,0,Negative,-0.296,No dominant emotion,,0,0,0,0,0,0,0,0
+"Perhaps my phone is defective, but people cannot hear me when I use this.",perhaps my phone is defective but people cannot hear me when i use this,0,Negative,-0.2382,disgust,disgust,0,0,1,0,0,0,0,0
+Don't buy this product.,don't buy this product,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"sucked, most of the stuff does not work with my phone.",sucked most of the stuff does not work with my phone,0,Negative,-0.4588,No dominant emotion,,0,0,0,0,0,0,0,0
+"No shifting, no bubbling, no peeling, not even a scratch, NOTHING!I couldn't be more happier with my new one for the Droid.",no shifting no bubbling no peeling not even a scratch nothing i couldn't be more happier with my new one for the droid,1,Negative,-0.4037,No dominant emotion,,0,0,0,0,0,0,0,0
+Worst software ever used.... If I could give this zero stars I would.,worst software ever used if i could give this zero stars i would,0,Negative,-0.6249,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Trying to make a call on these is an exercise in frustration.,trying to make a call on these is an exercise in frustration,0,Negative,-0.4767,anger,anger,1,0,0,0,0,0,0,0
+The case is a flimsy piece of plastic and has no front or side protection whatsoever.,the case is a flimsy piece of plastic and has no front or side protection whatsoever,0,Negative,-0.296,fear,"fear, sadness",0,0,0,1,0,1,0,0
+"I own a Jabra Earset and was very happy with it, but the sound quality, especially outgoing, on this is better.",i own a jabra earset and was very happy with it but the sound quality especially outgoing on this is better,1,Positive,0.862,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+"I love the camera, it's really pretty good quality.",i love the camera it's really pretty good quality,1,Positive,0.8973,joy,"anticipation, joy, surprise, trust",0,2,0,0,3,0,1,2
+Thank you for such great service.,thank you for such great service,1,Positive,0.765,No dominant emotion,,0,0,0,0,0,0,0,0
+Its a total package.,its a total package,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"The seller is very understanding and patient, I would definitely buy from them again.",the seller is very understanding and patient i would definitely buy from them again,1,Positive,0.4019,anticipation,"anticipation, trust",0,1,0,0,0,0,0,1
+I give Wirefly 1 star.I will contact Cingular/AT&T; and inform them of this practice.,i give wirefly star i will contact cingular at t and inform them of this practice,0,Neutral,0.0,trust,"anticipation, joy, trust",0,1,0,0,1,0,0,2
+It's AGGRAVATING!,it's aggravating,0,Negative,-0.4981,anger,"anger, sadness",1,0,0,0,0,1,0,0
+Great product for the price!.,great product for the price,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+"I have purchased these for both family and friends, and all enjoy their clarity and ease of use",i have purchased these for both family and friends and all enjoy their clarity and ease of use,1,Positive,0.8885,joy,"anticipation, joy, trust",0,1,0,0,2,0,0,2
+Virgin Wireless rocks and so does this cheap little phone!,virgin wireless rocks and so does this cheap little phone,1,Neutral,0.0,anger,"anger, anticipation, surprise, trust",1,1,0,0,0,0,1,1
+"None of it works, just don't buy it.",none of it works just don't buy it,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Muddy, low quality sound, and the casing around the wire's insert was poorly super glued and slid off.",muddy low quality sound and the casing around the wire's insert was poorly super glued and slid off,0,Positive,0.4215,disgust,disgust,0,0,1,0,0,0,0,0
+Please dont waste your money.,please dont waste your money,0,Positive,0.5621,anger,"anger, anticipation, disgust, joy, surprise, trust",1,1,1,0,1,0,1,1
+"All in all, I'm quite satisfied with this purchase.",all in all i'm quite satisfied with this purchase,1,Positive,0.4754,joy,joy,0,0,0,0,1,0,0,0
+"If you are looking for a good quality Motorola Headset keep looking, this isn't it.",if you are looking for a good quality motorola headset keep looking this isn't it,0,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Yet Plantronincs continues to use the same flawed charger design.,yet plantronincs continues to use the same flawed charger design,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+Disapointing Results.,disapointing results,0,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+Cumbersome design.,cumbersome design,0,Neutral,0.0,sadness,sadness,0,0,0,0,0,1,0,0
+"Great it was new packaged nice works good, no problems and it came in less time then I expected!!!!",great it was new packaged nice works good no problems and it came in less time then i expected,1,Positive,0.9221,anticipation,"anticipation, fear, joy, sadness, surprise, trust",0,3,0,1,1,1,1,1
+Great Product.,great product,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+It's A PIECE OF CRAP!,it's a piece of crap,0,Negative,-0.561,disgust,disgust,0,0,1,0,0,0,0,0
+"My experience was terrible..... This was my fourth bluetooth headset, and while it was much more comfortable than my last Jabra (which I HATED!!!",my experience was terrible this was my fourth bluetooth headset and while it was much more comfortable than my last jabra which i hated,0,Negative,-0.7443,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+This fixes all the problems.,this fixes all the problems,1,Negative,-0.4019,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Worst ever.,worst ever,0,Negative,-0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+I am very happy,i am very happy,1,Positive,0.6115,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+"I've had no trouble accessing the Internet, downloading ringtones or performing any of the functions.",i've had no trouble accessing the internet downloading ringtones or performing any of the functions,1,Positive,0.3089,No dominant emotion,,0,0,0,0,0,0,0,0
+"I can barely ever hear on it and am constantly saying ""what?""",i can barely ever hear on it and am constantly saying what,0,Neutral,0.0,trust,trust,0,0,0,0,0,0,0,1
+The battery life is highly unacceptable.,the battery life is highly unacceptable,0,Negative,-0.5095,anger,"anger, sadness",1,0,0,0,0,1,0,0
+That company is a joke.,that company is a joke,0,Positive,0.296,No dominant emotion,,0,0,0,0,0,0,0,0
+It does everything the description said it would.,it does everything the description said it would,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Due to this happening on every call I was forced to stop using this headset.,due to this happening on every call i was forced to stop using this headset,0,Negative,-0.6369,fear,fear,0,0,0,1,0,0,0,0
+"It works great with a car charger, especially if you cannot plug in two adapters at the same time.",it works great with a car charger especially if you cannot plug in two adapters at the same time,1,Positive,0.6249,anticipation,anticipation,0,1,0,0,0,0,0,0
+"Verizon tech support walked my through a few procedures, none of which worked and I ended up having to do a hard re-set, wiping out all my data.",verizon tech support walked my through a few procedures none of which worked and i ended up having to do a hard re set wiping out all my data,0,Positive,0.3182,fear,fear,0,0,0,1,0,0,0,0
+"Voice Quality, Signal Strength, Dropped Calls.",voice quality signal strength dropped calls,0,Positive,0.4939,trust,trust,0,0,0,0,0,0,0,1
+"It plays louder than any other speaker of this size; the price is so low that most would think the quality is lacking, however, it's not.",it plays louder than any other speaker of this size the price is so low that most would think the quality is lacking however it's not,1,Negative,-0.188,No dominant emotion,,0,0,0,0,0,0,0,0
+Better than expected.,better than expected,1,Positive,0.4404,anticipation,anticipation,0,1,0,0,0,0,0,0
+"It feels poorly constructed, the menus are difficult to navigate, and the buttons are so recessed that it is difficult to push them.",it feels poorly constructed the menus are difficult to navigate and the buttons are so recessed that it is difficult to push them,0,Negative,-0.6124,fear,fear,0,0,0,2,0,0,0,0
+Battery is holding up well.,battery is holding up well,1,Positive,0.2732,anger,anger,1,0,0,0,0,0,0,0
+Also difficult to put on.I'd recommend avoiding this product.,also difficult to put on i'd recommend avoiding this product,0,Negative,-0.34,fear,"fear, trust",0,0,0,2,0,0,0,1
+"I only used it two days, and it wasn't always easy to hear with.",i only used it two days and it wasn't always easy to hear with,0,Negative,-0.3412,No dominant emotion,,0,0,0,0,0,0,0,0
+I got the car charger and not even after a week the charger was broken...I went to plug it in and it started smoking.,i got the car charger and not even after a week the charger was broken i went to plug it in and it started smoking,0,Neutral,0.0,anger,"anger, fear, sadness",1,0,0,1,0,1,0,0
+Sprint - terrible customer service.,sprint terrible customer service,0,Negative,-0.4767,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Linked to my phone without effort.,linked to my phone without effort,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+THey are so cool!,they are so cool,1,Positive,0.5079,No dominant emotion,,0,0,0,0,0,0,0,0
+Easy to use.,easy to use,1,Positive,0.4404,No dominant emotion,,0,0,0,0,0,0,0,0
+Better Than New.,better than new,1,Positive,0.4404,No dominant emotion,,0,0,0,0,0,0,0,0
+"What possesed me to get this junk, I have no idea...",what possesed me to get this junk i have no idea,0,Negative,-0.296,No dominant emotion,,0,0,0,0,0,0,0,0
+Piece of trash.,piece of trash,0,Neutral,0.0,disgust,"disgust, sadness",0,0,1,0,0,1,0,0
+A pretty good product.,a pretty good product,1,Positive,0.7269,anticipation,"anticipation, joy, surprise, trust",0,2,0,0,2,0,1,2
+This is a great phone!.,this is a great phone,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+"For the price on Amazon, it is an excellent product, which I would highly recommend.",for the price on amazon it is an excellent product which i would highly recommend,1,Positive,0.8016,trust,"joy, trust",0,0,0,0,1,0,0,2
+Their Research and Development division obviously knows what they're doing.,their research and development division obviously knows what they're doing,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"The real killer is the volume, and of course it breaking.",the real killer is the volume and of course it breaking,0,Negative,-0.6486,trust,trust,0,0,0,0,0,0,0,1
+Those phones are working just fine now.,those phones are working just fine now,1,Positive,0.2023,No dominant emotion,,0,0,0,0,0,0,0,0
+I am more than happy with this product.,i am more than happy with this product,1,Positive,0.6096,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Poor Construction.,poor construction,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+This is infuriating.,this is infuriating,0,Negative,-0.5267,No dominant emotion,,0,0,0,0,0,0,0,0
+"Overall, I would recommend this phone over the new Walkman.",overall i would recommend this phone over the new walkman,1,Positive,0.3612,trust,trust,0,0,0,0,0,0,0,1
+Sprint charges for this service.,sprint charges for this service,0,Negative,-0.2732,No dominant emotion,,0,0,0,0,0,0,0,0
+"It is cheap, and it feel and look just as cheap.",it is cheap and it feel and look just as cheap,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+It fits my ear well and is comfortable on.,it fits my ear well and is comfortable on,1,Positive,0.6597,No dominant emotion,,0,0,0,0,0,0,0,0
+It doesn't work in Europe or Asia.,it doesn't work in europe or asia,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+clipping this to your belt will deffinitely make you feel like 50 cent's up-and-coming.,clipping this to your belt will deffinitely make you feel like cent's up and coming,1,Positive,0.3612,anger,"anger, anticipation, fear",1,1,0,1,0,0,0,0
+I like design and look of Jabra behing the ear headsets and 5020 is pretty comfortible to wear 24 hours a day without pain in the ear.,i like design and look of jabra behing the ear headsets and is pretty comfortible to wear hours a day without pain in the ear,1,Positive,0.8127,trust,"anticipation, fear, joy, sadness, trust",0,1,0,1,1,1,0,2
+I was amazed at the quick arrival of the two original lg cell phone batteries and and at a fraction of the price.,i was amazed at the quick arrival of the two original lg cell phone batteries and and at a fraction of the price,1,Positive,0.6705,anger,"anger, anticipation",1,1,0,0,0,0,0,0
+the worst phone from samsung...crap..... this crappy Samsung E715.. is the worst i have ever seeen.,the worst phone from samsung crap this crappy samsung e is the worst i have ever seeen,0,Negative,-0.9253,disgust,disgust,0,0,1,0,0,0,0,0
+the charger worked for about a week and then completely stopped charging my phone.,the charger worked for about a week and then completely stopped charging my phone,0,Negative,-0.2944,No dominant emotion,,0,0,0,0,0,0,0,0
+Poor product.,poor product,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+However I needed some better instructions.,however i needed some better instructions,0,Positive,0.4404,trust,trust,0,0,0,0,0,0,0,1
+You need two hands to operate the screen.This software interface is decade old and cannot compete with new software designs.,you need two hands to operate the screen this software interface is decade old and cannot compete with new software designs,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Worked very well paired with a Treo 700w and as a Skype headset on my PC (using a USB Bluetooth transceiver).,worked very well paired with a treo w and as a skype headset on my pc using a usb bluetooth transceiver,1,Positive,0.3384,No dominant emotion,,0,0,0,0,0,0,0,0
+"Steer clear of this product and go with the genuine Palm replacementr pens, which come in a three-pack.",steer clear of this product and go with the genuine palm replacementr pens which come in a three pack,0,Positive,0.3818,trust,trust,0,0,0,0,0,0,0,1
+DO NOT BUY DO NOT BUYIT SUCKS,do not buy do not buyit sucks,0,Positive,0.2755,No dominant emotion,,0,0,0,0,0,0,0,0
+This is a great product..... sure beats using your fingers!.,this is a great product sure beats using your fingers,1,Positive,0.7712,No dominant emotion,,0,0,0,0,0,0,0,0
+"Plus, I seriously do not believe it is worth its steep price point.",plus i seriously do not believe it is worth its steep price point,0,Positive,0.0516,No dominant emotion,,0,0,0,0,0,0,0,0
+All the other cases I've tried normally fall apart after a few months but this one seems to be in for the long haul.,all the other cases i've tried normally fall apart after a few months but this one seems to be in for the long haul,1,Neutral,0.0,sadness,"anticipation, fear, sadness",0,1,0,1,0,2,0,0
+Very Dissapointing Performance.,very dissapointing performance,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Don't make the same mistake that I did and please don't buy this phone.,don't make the same mistake that i did and please don't buy this phone,0,Neutral,-0.0258,sadness,sadness,0,0,0,0,0,1,0,0
+This phone might well be the worst I've ever had in any brand.,this phone might well be the worst i've ever had in any brand,0,Negative,-0.4588,No dominant emotion,,0,0,0,0,0,0,0,0
+Case was more or less an extra that I originally put on but later discarded because it scratched my ear.,case was more or less an extra that i originally put on but later discarded because it scratched my ear,0,Negative,-0.4767,fear,"fear, sadness",0,0,0,1,0,1,0,0
+I recommend iGo to anyone with different brand cell phones/mp3 players in the family.,i recommend igo to anyone with different brand cell phones mp players in the family,1,Positive,0.3612,trust,trust,0,0,0,0,0,0,0,1
+Don't bother - go to the store.,don't bother go to the store,0,Positive,0.2584,anticipation,anticipation,0,1,0,0,0,0,0,0
+"I posted more detailed comments under the grey or black phone, but i have the Fire Red and it's a great color!",i posted more detailed comments under the grey or black phone but i have the fire red and it's a great color,1,Positive,0.6049,fear,"fear, sadness",0,0,0,1,0,1,0,0
+I did not have any problem with this item and would order it again if needed.,i did not have any problem with this item and would order it again if needed,1,Positive,0.3089,fear,"fear, sadness",0,0,0,1,0,1,0,0
+You get what you pay for I guess.,you get what you pay for i guess,0,Negative,-0.1027,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"Not only did the software do a great job of this, I could also make my own ringtones form my existing CDs without an internet connection.",not only did the software do a great job of this i could also make my own ringtones form my existing cds without an internet connection,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+im surprised this is a good quality car charger and there's not much reviews about it.,im surprised this is a good quality car charger and there's not much reviews about it,1,Positive,0.5859,surprise,"anticipation, joy, surprise, trust",0,1,0,0,1,0,2,1
+These are fabulous!,these are fabulous,1,Positive,0.5707,No dominant emotion,,0,0,0,0,0,0,0,0
+"However, BT headsets are currently not good for real time games like first-person shooters since the audio delay messes me up.",however bt headsets are currently not good for real time games like first person shooters since the audio delay messes me up,0,Negative,-0.2973,anticipation,"anger, anticipation, disgust, fear, joy, sadness, surprise, trust",1,2,2,2,1,1,1,2
+I used bitpim (a free program you can find on the internet)to transfer data to the phone.The price of the cable was excellent.,i used bitpim a free program you can find on the internet to transfer data to the phone the price of the cable was excellent,1,Positive,0.7906,joy,"joy, surprise, trust",0,0,0,0,1,0,1,1
+Disappointing accessory from a good manufacturer.,disappointing accessory from a good manufacturer,0,Negative,-0.0772,anticipation,"anticipation, joy, sadness, surprise, trust",0,1,0,0,1,1,1,1
+"Performed awful -- muffled, tinny incoming sound and severe echo for those on the other end of the call.",performed awful muffled tinny incoming sound and severe echo for those on the other end of the call,0,Negative,-0.6808,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Very wind-resistant.,very wind resistant,1,Neutral,0.0,fear,fear,0,0,0,1,0,0,0,0
+"Obviously they have a terrible customer service, so you get what you pay for.",obviously they have a terrible customer service so you get what you pay for,0,Negative,-0.5423,anger,"anger, anticipation, disgust, fear, joy, sadness, trust",1,1,1,1,1,1,0,1
+"They do not last forever, but is not overly expensive to replace.Easy to operate and the sound is much better than others I have tried.",they do not last forever but is not overly expensive to replace easy to operate and the sound is much better than others i have tried,1,Positive,0.5927,No dominant emotion,,0,0,0,0,0,0,0,0
+"I contacted the company and they told me that, although the unit was still under warranty, if I couldn't produce my receipt I was out of luck.",i contacted the company and they told me that although the unit was still under warranty if i couldn't produce my receipt i was out of luck,0,Positive,0.4588,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Linksys should have some way to exchange a bad phone for a refurb unit or something!,linksys should have some way to exchange a bad phone for a refurb unit or something,0,Negative,-0.5848,anger,"anger, disgust, fear, sadness, trust",1,0,1,1,0,1,0,1
+Phone is sturdy as all nokia bar phones are.,phone is sturdy as all nokia bar phones are,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Great phone.,great phone,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+"When I placed my treo into the case, not only was it NOT snug, but there was A LOT of extra room on the sides.",when i placed my treo into the case not only was it not snug but there was a lot of extra room on the sides,0,Neutral,0.0,fear,"fear, sadness",0,0,0,1,0,1,0,0
+I'm pleased.,i'm pleased,1,Positive,0.4404,joy,joy,0,0,0,0,1,0,0,0
+Battery is terrible.,battery is terrible,0,Negative,-0.4767,anger,"anger, disgust, fear, sadness",2,0,1,1,0,1,0,0
+I found the product to be easy to set up and use.,i found the product to be easy to set up and use,1,Positive,0.4404,joy,"joy, trust",0,0,0,0,1,0,0,1
+The earpiece on this is too large or too heavy...it keeps falling out of my ear.,the earpiece on this is too large or too heavy it keeps falling out of my ear,0,Negative,-0.1531,sadness,sadness,0,0,0,0,0,1,0,0
+Utter crap.. Sound quality is TERRIBLE.,utter crap sound quality is terrible,0,Negative,-0.7735,disgust,"anger, disgust, fear, sadness",1,0,2,1,0,1,0,0
+"The charger arrived within the promised timeframe, but it did not work.",the charger arrived within the promised timeframe but it did not work,0,Positive,0.1901,No dominant emotion,,0,0,0,0,0,0,0,0
+"No ear loop needed, it's tiny and the sound is great.",no ear loop needed it's tiny and the sound is great,1,Positive,0.4404,No dominant emotion,,0,0,0,0,0,0,0,0
+"Finally, after three or four times the spring of the latch broke and I could not use it any longer on the visor.",finally after three or four times the spring of the latch broke and i could not use it any longer on the visor,0,Negative,-0.4215,anticipation,"anticipation, disgust, fear, joy, sadness, surprise, trust",0,3,1,1,1,1,2,1
+"The handsfree part works fine, but then the car tries to download the address book, and the Treo reboots.Overall, I still rate this device high.",the handsfree part works fine but then the car tries to download the address book and the treo reboots overall i still rate this device high,1,Positive,0.1027,No dominant emotion,,0,0,0,0,0,0,0,0
+Talk about USELESS customer service.,talk about useless customer service,0,Negative,-0.5473,No dominant emotion,,0,0,0,0,0,0,0,0
+"It felt too light and ""tinny."".",it felt too light and tinny,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+This does not fit the Palm Tungsten E2 and it broke the first time I tried to plug it in.,this does not fit the palm tungsten e and it broke the first time i tried to plug it in,0,Negative,-0.6007,anticipation,"anticipation, fear, sadness",0,1,0,1,0,1,0,0
+I'm happy about this purchase- good quality and low price.,i'm happy about this purchase good quality and low price,1,Positive,0.6705,anticipation,"anticipation, joy, surprise, trust",0,2,0,0,2,0,1,2
+I love the look and feel of Samsung flipphones.,i love the look and feel of samsung flipphones,1,Positive,0.6369,joy,joy,0,0,0,0,1,0,0,0
+Its well-designed and very sharp -- the blue is a very nice color.,its well designed and very sharp the blue is a very nice color,1,Positive,0.4754,sadness,sadness,0,0,0,0,0,1,0,0
+Does everything it should and more.,does everything it should and more,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I could not recommend these more.,i could not recommend these more,0,Negative,-0.2755,trust,trust,0,0,0,0,0,0,0,1
+Nice Sound.,nice sound,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+"Looks good in the picture, but this case was a huge disappointment!!",looks good in the picture but this case was a huge disappointment,0,Negative,-0.281,sadness,"anticipation, disgust, fear, joy, sadness, surprise, trust",0,1,1,1,1,2,1,1
+Much less than the jawbone I was going to replace it with.,much less than the jawbone i was going to replace it with,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Setup went very smoothly.,setup went very smoothly,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+its extremely slow and takes forever to do anything with it.,its extremely slow and takes forever to do anything with it,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"A must study for anyone interested in the ""worst sins"" of industrial design.",a must study for anyone interested in the worst sins of industrial design,0,Negative,-0.6597,disgust,"anger, disgust, fear, sadness",1,0,2,1,0,2,0,0
+The first thing that happened was that the tracking was off.,the first thing that happened was that the tracking was off,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"It is well made, easy to access the phone and has a handy, detachable belt clip.",it is well made easy to access the phone and has a handy detachable belt clip,1,Positive,0.6124,anger,"anger, fear",1,0,0,1,0,0,0,0
+Then I had to continue pairing it periodically since it somehow kept dropping.,then i had to continue pairing it periodically since it somehow kept dropping,0,Neutral,0.0,anticipation,"anticipation, trust",0,1,0,0,0,0,0,1
+Can't upload ringtones from a third party.,can't upload ringtones from a third party,0,Positive,0.4019,No dominant emotion,,0,0,0,0,0,0,0,0
+"Bluetooth does not work, phone locks up, screens just flash up and now it just makes calls randomly while in my pocket locked.",bluetooth does not work phone locks up screens just flash up and now it just makes calls randomly while in my pocket locked,0,Neutral,0.0,surprise,surprise,0,0,0,0,0,0,1,0
+Truly awful.,truly awful,0,Neutral,-0.0258,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+"It works fine on my Motorola 325 cellphone, and a lot better than the worn-out battery did.",it works fine on my motorola cellphone and a lot better than the worn out battery did,1,Positive,0.5719,anger,"anger, sadness",1,0,0,0,0,1,0,0
+The volume for the ringer is REAL good (you have choices how loud).,the volume for the ringer is real good you have choices how loud,1,Positive,0.4404,trust,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,2
+And none of the tones is acceptable.,and none of the tones is acceptable,0,Positive,0.3182,No dominant emotion,,0,0,0,0,0,0,0,0
+camera color balance is AWFUL.,camera color balance is awful,0,Negative,-0.5766,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+"This product is clearly not ready for prime time, I don't care how cool it looks, if you can't tell a call is coming in it's worthless.",this product is clearly not ready for prime time i don't care how cool it looks if you can't tell a call is coming in it's worthless,0,Negative,-0.7096,anticipation,"anger, anticipation, disgust, sadness",1,3,1,0,0,1,0,0
+I love the ringtones because they are so upbeat!,i love the ringtones because they are so upbeat,1,Positive,0.6696,joy,joy,0,0,0,0,1,0,0,0
+Chinese Forgeries Abound!.,chinese forgeries abound,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Easy to pair with my Samsung Cell.,easy to pair with my samsung cell,1,Positive,0.4404,No dominant emotion,,0,0,0,0,0,0,0,0
+The instructions didn't explain that a microphone jack could be used.,the instructions didn't explain that a microphone jack could be used,0,Neutral,0.0,trust,trust,0,0,0,0,0,0,0,2
+i would advise to not purchase this item it never worked very well.,i would advise to not purchase this item it never worked very well,0,Negative,-0.2572,trust,trust,0,0,0,0,0,0,0,1
+Too bad you have to pay up to $$$ a month for the service!,too bad you have to pay up to a month for the service,0,Negative,-0.636,anger,"anger, anticipation, disgust, fear, joy, sadness, trust",1,1,1,1,1,1,0,1
+Works well.,works well,1,Positive,0.2732,No dominant emotion,,0,0,0,0,0,0,0,0
+The nokia CA-42 USB cable did not work with my phone.,the nokia ca usb cable did not work with my phone,0,Neutral,0.0,surprise,surprise,0,0,0,0,0,0,1,0
+Clear crisp sound.,clear crisp sound,1,Positive,0.3818,trust,trust,0,0,0,0,0,0,0,1
+"I have to use the smallest earpieces provided, but it stays on pretty well.",i have to use the smallest earpieces provided but it stays on pretty well,1,Positive,0.7876,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+"The biggest complaint I have is, the battery drains superfast.",the biggest complaint i have is the battery drains superfast,0,Negative,-0.296,anger,anger,2,0,0,0,0,0,0,0
+The design might be ergonomic in theory but I could not stand having these in my ear.,the design might be ergonomic in theory but i could not stand having these in my ear,0,Neutral,0.0,anticipation,"anticipation, trust",0,1,0,0,0,0,0,1
+Do NOT buy if you want to use the holster.,do not buy if you want to use the holster,0,Positive,0.0772,No dominant emotion,,0,0,0,0,0,0,0,0
+The phone can also take great pictures and even video clips.,the phone can also take great pictures and even video clips,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+It doesn't make you look cool.,it doesn't make you look cool,0,Positive,0.3182,No dominant emotion,,0,0,0,0,0,0,0,0
+"Because both ears are occupied, background is not distracting at all.",because both ears are occupied background is not distracting at all,1,Positive,0.2235,anger,"anger, anticipation",1,1,0,0,0,0,0,0
+"Comfortable fit - you need your headset to be comfortable for at least an hour at a time, if not for an entire day.",comfortable fit you need your headset to be comfortable for at least an hour at a time if not for an entire day,1,Positive,0.8442,anticipation,anticipation,0,1,0,0,0,0,0,0
+"Also, the phone doesn't seem to accept anything except CBR mp3s, preferably ripped by Windows Media Player.",also the phone doesn't seem to accept anything except cbr mp s preferably ripped by windows media player,0,Negative,-0.2924,No dominant emotion,,0,0,0,0,0,0,0,0
+You can't beat the price on these.,you can't beat the price on these,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"* Comes with a strong light that you can use to light up your camera shots, and even flash SOS signals (seriously!",comes with a strong light that you can use to light up your camera shots and even flash sos signals seriously,1,Positive,0.4389,anger,"anger, fear, sadness, surprise",1,0,0,1,0,1,1,0
+lightweight and works well.,lightweight and works well,1,Positive,0.2732,No dominant emotion,,0,0,0,0,0,0,0,0
+So just beware.,so just beware,0,Neutral,0.0,anticipation,"anticipation, fear",0,1,0,1,0,0,0,0
+I love this cable - it allows me to connect any mini-USB device to my PC.,i love this cable it allows me to connect any mini usb device to my pc,1,Positive,0.6369,joy,"joy, surprise",0,0,0,0,1,0,1,0
+So anyone near you will hear part of your conversation.,so anyone near you will hear part of your conversation,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+This is cool because most cases are just open there allowing the screen to get all scratched up.,this is cool because most cases are just open there allowing the screen to get all scratched up,1,Positive,0.3182,fear,"fear, sadness",0,0,0,1,0,1,0,0
+I bought this phone as a replacement for my StarTac and have regretted it since.,i bought this phone as a replacement for my startac and have regretted it since,0,Negative,-0.3818,sadness,sadness,0,0,0,0,0,1,0,0
+Appears to actually outperform the original battery from China that came with my V325i.,appears to actually outperform the original battery from china that came with my v i,1,Positive,0.3182,anger,anger,1,0,0,0,0,0,0,0
+Can't store anything but phone numbers to SIM.,can't store anything but phone numbers to sim,0,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+"It lasts less than 3o minutes, if I actually try to use the phone.My wife has the same phone with the same problem.",it lasts less than o minutes if i actually try to use the phone my wife has the same phone with the same problem,0,Negative,-0.4019,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Poor quality.,poor quality,0,Negative,-0.4767,No dominant emotion,,0,0,0,0,0,0,0,0
+"jabra ear gels ""R"" the best!.",jabra ear gels r the best,1,Positive,0.6696,No dominant emotion,,0,0,0,0,0,0,0,0
+Not worth it.,not worth it,0,Negative,-0.1695,No dominant emotion,,0,0,0,0,0,0,0,0
+The phone crashed completely and now I have to get it replaced.,the phone crashed completely and now i have to get it replaced,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"It quit working after I'd used it for about 18 months, so I just purchased another one because this is the best headset I've ever owned.",it quit working after i'd used it for about months so i just purchased another one because this is the best headset i've ever owned,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+"Unfortunately it will not recharge my iPhone 4s, despite connecting it from multiple power sources (iMac, external battery, wall outlet, etc).",unfortunately it will not recharge my iphone s despite connecting it from multiple power sources imac external battery wall outlet etc,0,Negative,-0.34,anger,anger,1,0,0,0,0,0,0,0
+It was a great phone.,it was a great phone,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+if you simply want a small flip phone -- look elsewhere as the extra bells & whistles are mediocre.,if you simply want a small flip phone look elsewhere as the extra bells whistles are mediocre,0,Positive,0.0772,No dominant emotion,,0,0,0,0,0,0,0,0
+"Good value, works fine - power via USB, car, or wall outlet.",good value works fine power via usb car or wall outlet,1,Positive,0.7269,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+My phone doesn't slide around my car now and the grip prevents my phone from slipping out of my hand.,my phone doesn't slide around my car now and the grip prevents my phone from slipping out of my hand,1,Positive,0.5423,No dominant emotion,,0,0,0,0,0,0,0,0
+This is simply the BEST bluetooth headset for sound quality!,this is simply the best bluetooth headset for sound quality,1,Positive,0.7371,No dominant emotion,,0,0,0,0,0,0,0,0
+Think it over when you plan to own this one!This sure is the last MOTO phone for me!,think it over when you plan to own this one this sure is the last moto phone for me,0,Positive,0.4374,anticipation,anticipation,0,1,0,0,0,0,0,0
+"In the span of an hour, I had two people exclaim ""Whoa - is that the new phone on TV?!?",in the span of an hour i had two people exclaim whoa is that the new phone on tv,1,Neutral,0.0,surprise,surprise,0,0,0,0,0,0,1,0
+I have always used corded headsets and the freedom from the wireless is very helpful.,i have always used corded headsets and the freedom from the wireless is very helpful,1,Positive,0.807,joy,"anger, anticipation, joy, surprise, trust",1,1,0,0,2,0,1,2
+"This case has passed the one year mark and while it shows signs of wear, it is 100% functional.",this case has passed the one year mark and while it shows signs of wear it is functional,1,Neutral,0.0,trust,"fear, sadness, trust",0,0,0,1,0,1,0,2
+"Other than that, the leather is nice and soft; the fit is very tight; the cut out for the face is a good shape.",other than that the leather is nice and soft the fit is very tight the cut out for the face is a good shape,1,Positive,0.7037,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+It has everything I need and I couldn't ask for more.,it has everything i need and i couldn't ask for more,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+After receiving and using the product for just 2 days it broke.,after receiving and using the product for just days it broke,0,Negative,-0.4215,anticipation,"anticipation, fear, joy, sadness, surprise",0,1,0,1,1,1,1,0
+This product is great... it makes working a lot easier I can go to the copier while waiting on hold for something.,this product is great it makes working a lot easier i can go to the copier while waiting on hold for something,1,Positive,0.7845,No dominant emotion,,0,0,0,0,0,0,0,0
+None of the three sizes they sent with the headset would stay in my ears.,none of the three sizes they sent with the headset would stay in my ears,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+T-Mobile has the best customer service anywhere.,t mobile has the best customer service anywhere,1,Positive,0.6369,anticipation,anticipation,0,1,0,0,0,0,0,0
+Arrived quickly and much less expensive than others being sold.,arrived quickly and much less expensive than others being sold,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+We have tried 2 units and they both failed within 2 months.. Pros,we have tried units and they both failed within months pros,0,Negative,-0.5106,No dominant emotion,,0,0,0,0,0,0,0,0
+"Provides good protection and looks classy, too.",provides good protection and looks classy too,1,Positive,0.7003,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Krussel Always good.,krussel always good,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"The tracfonewebsite is user friendly and makes it easy toactivate, etc.",the tracfonewebsite is user friendly and makes it easy toactivate etc,1,Positive,0.7269,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+The design is very good.4.,the design is very good,1,Neutral,0.0,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+I great reception all the time.,i great reception all the time,1,Positive,0.6249,anticipation,anticipation,0,1,0,0,0,0,0,0
+I would highly recommend this product.,i would highly recommend this product,1,Positive,0.4201,trust,trust,0,0,0,0,0,0,0,1
+"Couldn't use the unit with sunglasses, not good in Texas!",couldn't use the unit with sunglasses not good in texas,0,Negative,-0.4015,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+It dit not work most of the time with my Nokia 5320.,it dit not work most of the time with my nokia,0,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+"Bought mainly for the charger, which broke soon after purchasing.",bought mainly for the charger which broke soon after purchasing,0,Negative,-0.4215,fear,"fear, sadness",0,0,0,1,0,1,0,0
+"If you like a loud buzzing to override all your conversations, then this phone is for you!",if you like a loud buzzing to override all your conversations then this phone is for you,0,Positive,0.4199,No dominant emotion,,0,0,0,0,0,0,0,0
+Fantastic buy and will get again for whatever my next phone is,fantastic buy and will get again for whatever my next phone is,1,Positive,0.5574,No dominant emotion,,0,0,0,0,0,0,0,0
+"stay away from this store, be careful.",stay away from this store be careful,0,Positive,0.1531,anticipation,anticipation,0,1,0,0,0,0,0,0
+This BlueAnt Supertooth hands-free phone speaker is AWESOME.,this blueant supertooth hands free phone speaker is awesome,1,Positive,0.7034,No dominant emotion,,0,0,0,0,0,0,0,0
+Does not fit.,does not fit,0,Negative,-0.2755,No dominant emotion,,0,0,0,0,0,0,0,0
+.... Item arrived quickly and works great with my Metro PCS Samsung SCH-r450 slider phone and Sony Premium Sound in ear plugs.,item arrived quickly and works great with my metro pcs samsung sch r slider phone and sony premium sound in ear plugs,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+"It is light, has plenty of battery capacity, and is very confortable to wear for somewhat extended periods of time.",it is light has plenty of battery capacity and is very confortable to wear for somewhat extended periods of time,1,Neutral,0.0,anger,"anger, anticipation, trust",1,1,0,0,0,0,0,1
+disappointing.,disappointing,0,Negative,-0.4939,sadness,sadness,0,0,0,0,0,1,0,0
+Blue Ant is easy to use.,blue ant is easy to use,1,Positive,0.4404,sadness,sadness,0,0,0,0,0,1,0,0
+Cheap but hey it works.. Was pleasantly suprised given the low cost of this item.,cheap but hey it works was pleasantly suprised given the low cost of this item,1,Positive,0.3612,No dominant emotion,,0,0,0,0,0,0,0,0
+The camera on the phone may be used as a dustpan when indoors... I'd rather be using a disposable then this.,the camera on the phone may be used as a dustpan when indoors i'd rather be using a disposable then this,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Then a few days later the a puff of smoke came out of the phone while in use.,then a few days later the a puff of smoke came out of the phone while in use,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+It's very convenient and simple to use - gets job done & makes the car ride so much smoother.,it's very convenient and simple to use gets job done makes the car ride so much smoother,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The nano stated it.My son was dissapointed.,the nano stated it my son was dissapointed,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The sound quality is excellent as well.,the sound quality is excellent as well,1,Positive,0.7003,joy,"joy, trust",0,0,0,0,1,0,0,1
+Its the best headset I have used.,its the best headset i have used,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+Would not reccommend.,would not reccommend,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+They have been around for years and carries the highest quality of anti-glare screen protector that I have found to date.,they have been around for years and carries the highest quality of anti glare screen protector that i have found to date,1,Neutral,0.0,fear,"anger, anticipation, fear, joy, surprise, trust",1,1,0,2,2,0,1,2
+Just what I wanted.,just what i wanted,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+This particular model would not work with my Motorola Q smartphone.,this particular model would not work with my motorola q smartphone,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+wont work right or atleast for me.,wont work right or atleast for me,0,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+in addition it feels &amp; looks as if the phone is all lightweight cheap plastic.,in addition it feels amp looks as if the phone is all lightweight cheap plastic,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"But now that it is ""out of warranty"" the same problems reoccure.Bottom line... put your money somewhere else... Cingular will not support it.",but now that it is out of warranty the same problems reoccure bottom line put your money somewhere else cingular will not support it,0,Negative,-0.7534,sadness,"anger, anticipation, fear, joy, sadness, surprise, trust",1,1,0,1,1,2,1,2
+"I really wanted the Plantronics 510 to be the right one, but it has too many issues for me.The good",i really wanted the plantronics to be the right one but it has too many issues for me the good,0,Positive,0.5927,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Great product.,great product,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Crisp and Clear.,crisp and clear,1,Positive,0.3818,trust,trust,0,0,0,0,0,0,0,1
+AFter the first charge kept going dead after 12 minutes.,after the first charge kept going dead after minutes,0,Negative,-0.6486,No dominant emotion,,0,0,0,0,0,0,0,0
+"VERY cheap plastic, creaks like an old wooden floor.",very cheap plastic creaks like an old wooden floor,0,Positive,0.3612,No dominant emotion,,0,0,0,0,0,0,0,0
+"I get absolutely horrible reception in my apartment, where with other phones I have not had this problem.",i get absolutely horrible reception in my apartment where with other phones i have not had this problem,0,Negative,-0.7856,fear,"anger, disgust, fear, sadness",1,0,1,2,0,1,0,0
+The reception has been generally good.,the reception has been generally good,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"Excellent sound, battery life and inconspicuous to boot!.",excellent sound battery life and inconspicuous to boot,1,Positive,0.6114,anger,"anger, joy, trust",1,0,0,0,1,0,0,1
+Great bluetooth!.,great bluetooth,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+I highly recommend this case.,i highly recommend this case,1,Positive,0.4201,fear,"fear, sadness, trust",0,0,0,1,0,1,0,1
+WORTHWHILE.,worthwhile,1,Positive,0.34,No dominant emotion,,0,0,0,0,0,0,0,0
+This is a great deal.,this is a great deal,1,Positive,0.6249,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"After my phone got to be about a year old, it's been slowly breaking despite much care on my part.",after my phone got to be about a year old it's been slowly breaking despite much care on my part,0,Negative,-0.3875,No dominant emotion,,0,0,0,0,0,0,0,0
+I am sorry I made this purchase.,i am sorry i made this purchase,0,Negative,-0.0772,No dominant emotion,,0,0,0,0,0,0,0,0
+I bought these hoping I could make my Bluetooth headset fit better but these things made it impossible to wear.,i bought these hoping i could make my bluetooth headset fit better but these things made it impossible to wear,0,Positive,0.5574,sadness,"sadness, trust",0,0,0,0,0,1,0,1
+Treo and T-Mobile refused to replace it again and forced me to buy another phone without any kind of upgrade discount.,treo and t mobile refused to replace it again and forced me to buy another phone without any kind of upgrade discount,0,Negative,-0.6369,anticipation,"anticipation, fear, joy, sadness, trust",0,1,0,1,1,1,0,1
+It was horrible!.,it was horrible,0,Negative,-0.5848,anger,"anger, disgust, fear",1,0,1,1,0,0,0,0
+I don't think it would hold it too securly on your belt.,i don't think it would hold it too securly on your belt,0,Neutral,0.0,anger,"anger, fear",1,0,0,1,0,0,0,0
+This allows the possibility of double booking for the same date and time after the first.,this allows the possibility of double booking for the same date and time after the first,0,Neutral,0.0,anticipation,anticipation,0,2,0,0,0,0,0,0
+They work about 2 weeks then break.,they work about weeks then break,0,Neutral,0.0,surprise,surprise,0,0,0,0,0,0,1,0
+It is simple to use and I like it.,it is simple to use and i like it,1,Positive,0.3612,No dominant emotion,,0,0,0,0,0,0,0,0
+"It's a great tool for entertainment, communication, and data management.Oh, be sure to use ActiveSync 4.2 for optimal data synchronization results!",it's a great tool for entertainment communication and data management oh be sure to use activesync for optimal data synchronization results,1,Positive,0.8999,trust,"anticipation, joy, surprise, trust",0,2,0,0,1,0,1,3
+I can't use this case because the smell is disgusting.,i can't use this case because the smell is disgusting,0,Negative,-0.5267,anger,"anger, disgust, fear, sadness",2,0,2,2,0,1,0,0
+NOT WHAT I WANTED.,not what i wanted,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I own 2 of these cases and would order another.,i own of these cases and would order another,1,Neutral,0.0,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Great Phone.,great phone,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+I bought this battery with a coupon from Amazon and I'm very happy with my purchase.,i bought this battery with a coupon from amazon and i'm very happy with my purchase,1,Positive,0.6901,anger,"anger, anticipation, joy, trust",1,1,0,0,1,0,0,1
+"The internet access was fine, it the rare instance that it worked.",the internet access was fine it the rare instance that it worked,0,Positive,0.2023,No dominant emotion,,0,0,0,0,0,0,0,0
+Perfect for the PS3.,perfect for the ps,1,Positive,0.5719,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+"Five star Plus, plus.",five star plus plus,1,Neutral,0.0,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+A good quality bargain.. I bought this after I bought a cheapy from Big Lots that sounded awful and people on the other end couldn't hear me.,a good quality bargain i bought this after i bought a cheapy from big lots that sounded awful and people on the other end couldn't hear me,1,Positive,0.1779,trust,"anger, anticipation, disgust, fear, joy, sadness, surprise, trust",1,1,1,1,1,1,1,2
+$50 Down the drain.,down the drain,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I tried talking real loud but shouting on the telephone gets old and I was still told it wasn't great.,i tried talking real loud but shouting on the telephone gets old and i was still told it wasn't great,0,Negative,-0.6642,trust,trust,0,0,0,0,0,0,0,1
+"Good , works fine.",good works fine,1,Positive,0.5719,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+For the price this was a great deal.,for the price this was a great deal,1,Positive,0.6249,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"Great price, too!",great price too,1,Positive,0.6588,No dominant emotion,,0,0,0,0,0,0,0,0
+"If there is a wind, it is completely useless.",if there is a wind it is completely useless,0,Negative,-0.4754,No dominant emotion,,0,0,0,0,0,0,0,0
+Yes it's shiny on front side - and I love it!,yes it's shiny on front side and i love it,1,Positive,0.8016,joy,joy,0,0,0,0,1,0,0,0
+Does Not Work.,does not work,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"At first I thought I was grtting a good deal at $7.44, until I plugged it into my phone (V3c Razr).",at first i thought i was grtting a good deal at until i plugged it into my phone v c razr,0,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,3,0,0,2,0,2,2
+The reception through this headset is excellent.,the reception through this headset is excellent,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+2 thumbs up to this seller,thumbs up to this seller,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"I have a Verizon LG phone and they work well together, good reception and range that exceeds 20 feet line of sight.",i have a verizon lg phone and they work well together good reception and range that exceeds feet line of sight,1,Positive,0.6124,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Improper description.... I had to return it.,improper description i had to return it,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+#1 It Works - #2 It is Comfortable.,it works it is comfortable,1,Positive,0.5106,No dominant emotion,,0,0,0,0,0,0,0,0
+Battery charge-life is quite long.,battery charge life is quite long,1,Neutral,0.0,anger,"anger, anticipation",1,1,0,0,0,0,0,0
+The Jabra EarGels fit my ears very well.,the jabra eargels fit my ears very well,1,Positive,0.5984,No dominant emotion,,0,0,0,0,0,0,0,0
+Battery has no life.,battery has no life,0,Negative,-0.296,anger,anger,1,0,0,0,0,0,0,0
+I checked everywhere and there is no feature for it which is really disappointing.,i checked everywhere and there is no feature for it which is really disappointing,0,Negative,-0.6901,sadness,sadness,0,0,0,0,0,1,0,0
+Product is exactly as described.,product is exactly as described,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Gets a signal when other Verizon phones won't.,gets a signal when other verizon phones won't,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Doesn't do the job.,doesn't do the job,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I would recommend it.,i would recommend it,1,Positive,0.3612,trust,trust,0,0,0,0,0,0,0,1
+Plan on ordering from them again and again.,plan on ordering from them again and again,1,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+"That being said, for a phone, the camera is very nice; many cool effects to play with, and video is decent as well.",that being said for a phone the camera is very nice many cool effects to play with and video is decent as well,1,Positive,0.8464,No dominant emotion,,0,0,0,0,0,0,0,0
+I have been very satisfied with this cell phone from day one.,i have been very satisfied with this cell phone from day one,1,Positive,0.4754,joy,joy,0,0,0,0,1,0,0,0
+They keep getting better and better (this is my third one and I've had numerous Palms too).,they keep getting better and better this is my third one and i've had numerous palms too,1,Positive,0.7003,No dominant emotion,,0,0,0,0,0,0,0,0
+Awkward to use and unreliable.,awkward to use and unreliable,0,Negative,-0.1531,trust,trust,0,0,0,0,0,0,0,1
+The shipping time was also very quick!,the shipping time was also very quick,1,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+Not as good as I had hoped.,not as good as i had hoped,0,Positive,0.05,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Good case!.,good case,1,Positive,0.4926,anticipation,"anticipation, fear, joy, sadness, surprise, trust",0,1,0,1,1,1,1,1
+Doesn't Work.,doesn't work,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Really good product.,really good product,1,Positive,0.4927,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Unfortunately it did not work.,unfortunately it did not work,0,Negative,-0.34,No dominant emotion,,0,0,0,0,0,0,0,0
+All three broke within two months of use.,all three broke within two months of use,0,Negative,-0.4215,fear,"fear, sadness",0,0,0,1,0,1,0,0
+dont buy it.,dont buy it,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"My father has the V265, and the battery is dying.",my father has the v and the battery is dying,0,Neutral,0.0,anger,"anger, disgust, fear, sadness, trust",2,0,1,1,0,1,0,1
+"However, the ear pads come off easily and after only one week I lost one.",however the ear pads come off easily and after only one week i lost one,0,Neutral,0.0258,sadness,sadness,0,0,0,0,0,1,0,0
+"The calls drop, the phone comes on and off at will, the screen goes black and the worst of all it stops ringing intermittently.",the calls drop the phone comes on and off at will the screen goes black and the worst of all it stops ringing intermittently,0,Negative,-0.7783,sadness,sadness,0,0,0,0,0,1,0,0
+"Horrible, horrible protector.",horrible horrible protector,0,Negative,-0.7906,anger,"anger, disgust, fear, trust",2,0,2,2,0,0,0,1
+I don't like this Nokia either.,i don't like this nokia either,0,Negative,-0.2755,No dominant emotion,,0,0,0,0,0,0,0,0
+"Reaching for the bottom row is uncomfortable, and the send and end keys are not where I expect them to be.3.",reaching for the bottom row is uncomfortable and the send and end keys are not where i expect them to be,0,Negative,-0.2023,anger,"anger, anticipation, sadness, surprise, trust",1,1,0,0,0,1,1,1
+I have bought this Nokia cell phone a few weeks ago and it was a nightmare.,i have bought this nokia cell phone a few weeks ago and it was a nightmare,0,Neutral,0.0,fear,fear,0,0,0,1,0,0,0,0
+It would take too long to describe how bad my customer service experience has been with Amazon.,it would take too long to describe how bad my customer service experience has been with amazon,0,Negative,-0.4215,anger,"anger, anticipation, disgust, fear, sadness",1,1,1,1,0,1,0,0
+the only VERY DISAPPOINTING thing was there was NO SPEAKERPHONE!!!!,the only very disappointing thing was there was no speakerphone,0,Negative,-0.8767,sadness,sadness,0,0,0,0,0,1,0,0
+Terrible.. My car will not accept this cassette.,terrible my car will not accept this cassette,0,Negative,-0.6467,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+"Product is useless, since it does not have enough charging current to charge the 2 cellphones I was planning to use it with.",product is useless since it does not have enough charging current to charge the cellphones i was planning to use it with,0,Negative,-0.4215,anticipation,"anticipation, trust",0,1,0,0,0,0,0,1
+It's not what it says it is.,it's not what it says it is,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Stay Away From the Q!.,stay away from the q,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Used and dirty.,used and dirty,0,Negative,-0.4404,disgust,disgust,0,0,1,0,0,0,0,0
+Very unreliable service from T-mobile !,very unreliable service from t mobile,0,Neutral,0.0,anticipation,"anticipation, trust",0,1,0,0,0,0,0,1
+Not good enough for the price.,not good enough for the price,0,Negative,-0.3412,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+I bought two of them and neither will charge.,i bought two of them and neither will charge,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+It looks very nice.,it looks very nice,1,Positive,0.4754,No dominant emotion,,0,0,0,0,0,0,0,0
+"This is an excellent tool, especially when paired with your phone's auto-answer.",this is an excellent tool especially when paired with your phone's auto answer,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+I have read other's reviews here but I haven't had any problem with it.,i have read other's reviews here but i haven't had any problem with it,1,Positive,0.438,fear,"fear, sadness",0,0,0,1,0,1,0,0
+These products cover up the important light sensor above the ear outlet.,these products cover up the important light sensor above the ear outlet,0,Positive,0.2023,trust,trust,0,0,0,0,0,0,0,2
+Comfortable in my hand.,comfortable in my hand,1,Positive,0.7579,No dominant emotion,,0,0,0,0,0,0,0,0
+Just does not work.,just does not work,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Poor Reliability.,poor reliability,0,Negative,-0.4767,trust,trust,0,0,0,0,0,0,0,1
+(It works!),it works,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"If I take a picture, the battery drops a bar, and starts beeping, letting me know its dieing.",if i take a picture the battery drops a bar and starts beeping letting me know its dieing,0,Neutral,0.0,anger,"anger, anticipation",1,1,0,0,0,0,0,0
+"Terrible product, and waste of money!",terrible product and waste of money,0,Negative,-0.7345,anger,"anger, anticipation, disgust, fear, joy, sadness, surprise, trust",2,1,2,1,1,1,1,1
+Last time buying from you.,last time buying from you,0,Neutral,0.0,anticipation,anticipation,0,1,0,0,0,0,0,0
+It was a waste of my money.,it was a waste of my money,0,Negative,-0.4215,anger,"anger, anticipation, disgust, joy, surprise, trust",1,1,1,0,1,0,1,1
+So far it has worked like a charm.,so far it has worked like a charm,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+"I have only had it for a few weeks, but so far, so good.",i have only had it for a few weeks but so far so good,1,Positive,0.7654,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"But, in any case, the best part is, you can download these pictures to your laptop using IR, or even send pictures from your laptop to the phone.",but in any case the best part is you can download these pictures to your laptop using ir or even send pictures from your laptop to the phone,1,Positive,0.7783,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Would recommend this item.,would recommend this item,1,Positive,0.3612,trust,trust,0,0,0,0,0,0,0,1
+It's been my choice headset for years.Great sound; good volume; good noise cancellation.,it's been my choice headset for years great sound good volume good noise cancellation,1,Positive,0.7003,anticipation,"anticipation, joy, surprise, trust",0,2,0,0,2,0,2,2
+"Nice case, feels good in your hands.",nice case feels good in your hands,1,Positive,0.6908,anticipation,"anticipation, fear, joy, sadness, surprise, trust",0,1,0,1,1,1,1,1
+The item received was Counterfeit.,the item received was counterfeit,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Just really good.. So far, probably the best BT headset I have ever had.",just really good so far probably the best bt headset i have ever had,1,Positive,0.8122,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Works fine.,works fine,1,Positive,0.2023,No dominant emotion,,0,0,0,0,0,0,0,0
+I received my headset in good time and was happy with it.,i received my headset in good time and was happy with it,1,Positive,0.765,anticipation,"anticipation, joy, surprise, trust",0,3,0,0,2,0,1,2
+I was very pleased to see that I could replace my well travled swivel holster for my Blackberry flip.,i was very pleased to see that i could replace my well travled swivel holster for my blackberry flip,1,Positive,0.6478,joy,joy,0,0,0,0,1,0,0,0
+My sister has one also and she loves it.,my sister has one also and she loves it,1,Positive,0.5719,joy,joy,0,0,0,0,1,0,0,0
+Good Quality.,good quality,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+This is by far the worst purchase I've made on Amazon.,this is by far the worst purchase i've made on amazon,0,Negative,-0.5267,No dominant emotion,,0,0,0,0,0,0,0,0
+Excellent dual-purpose headset.,excellent dual purpose headset,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+Excellent!.,excellent,1,Positive,0.6114,joy,"joy, trust",0,0,0,0,1,0,0,1
+Does not work for listening to music with the cingular 8125.,does not work for listening to music with the cingular,0,Neutral,0.0,joy,"joy, sadness",0,0,0,0,1,1,0,0
+"It seems completely secure, both holding on to my belt, and keeping the iPhone inside.",it seems completely secure both holding on to my belt and keeping the iphone inside,1,Positive,0.4005,anger,"anger, fear",1,0,0,1,0,0,0,0
+"The bottowm line...another worthless, cheap gimmick from Sprint.",the bottowm line another worthless cheap gimmick from sprint,0,Negative,-0.4404,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+Having trouble with volume.,having trouble with volume,0,Negative,-0.4019,No dominant emotion,,0,0,0,0,0,0,0,0
+The only good thing was that it fits comfortably on small ears.,the only good thing was that it fits comfortably on small ears,1,Positive,0.6908,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+WARNING - DO NOT BUY!!.,warning do not buy,0,Negative,-0.5743,fear,fear,0,0,0,1,0,0,0,0
+"I am pairing this with my iphone, and I could not be happier with it so far.",i am pairing this with my iphone and i could not be happier with it so far,1,Negative,-0.4168,No dominant emotion,,0,0,0,0,0,0,0,0
+"When it opens, the battery connection is broken and the device is turned off.",when it opens the battery connection is broken and the device is turned off,0,Negative,-0.4767,anger,"anger, fear, sadness",2,0,0,1,0,1,0,0
+"I didn't want the clip going over the top of my ear, causing discomfort.",i didn't want the clip going over the top of my ear causing discomfort,0,Negative,-0.3009,anticipation,"anticipation, sadness, trust",0,1,0,0,0,1,0,1
+Best headset ever!!!.,best headset ever,1,Positive,0.7249,No dominant emotion,,0,0,0,0,0,0,0,0
+Don't trust their website and don't expect any helpful support.,don't trust their website and don't expect any helpful support,0,Negative,-0.3257,trust,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,3
+It was that loud.Glad to say that the Plantronics 510 maintains a flawless connection to my cell and with no static during normal use.,it was that loud glad to say that the plantronics maintains a flawless connection to my cell and with no static during normal use,1,Positive,0.2732,anticipation,"anticipation, joy",0,1,0,0,1,0,0,0
+The speaker is of low quality so as making the ring tones sound very cheap.,the speaker is of low quality so as making the ring tones sound very cheap,0,Negative,-0.2732,No dominant emotion,,0,0,0,0,0,0,0,0
+"Fits comfortably, came with three sizes of earbud tips.",fits comfortably came with three sizes of earbud tips,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+Excellent product for the price.,excellent product for the price,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+Bad Reception.,bad reception,0,Negative,-0.5423,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+This product is very High quality Chinese CRAP!!!!!!,this product is very high quality chinese crap,0,Negative,-0.6706,disgust,disgust,0,0,1,0,0,0,0,0
+It was quite comfortable in the ear.,it was quite comfortable in the ear,1,Positive,0.5563,No dominant emotion,,0,0,0,0,0,0,0,0
+Great phone.,great phone,1,Positive,0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+Don't buy this product - It fails!.,don't buy this product it fails,0,Negative,-0.4753,No dominant emotion,,0,0,0,0,0,0,0,0
+Everything about this product is wrong.First,everything about this product is wrong first,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The pairing of the two devices was so easy it barely took a couple minutes before I started making calls with the voice dialing feature.,the pairing of the two devices was so easy it barely took a couple minutes before i started making calls with the voice dialing feature,1,Positive,0.5777,No dominant emotion,,0,0,0,0,0,0,0,0
+"This was utterly confusing at first, which caused me to lose a couple of very, very important contacts.",this was utterly confusing at first which caused me to lose a couple of very very important contacts,0,Negative,-0.3657,anger,"anger, disgust, fear, sadness, surprise, trust",1,0,1,1,0,1,1,1
+Terrible phone holder.,terrible phone holder,0,Negative,-0.4767,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+The cutouts and buttons are placed perfectly.,the cutouts and buttons are placed perfectly,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+I love being able to use one headset for both by land-line and cell.,i love being able to use one headset for both by land line and cell,1,Positive,0.6369,joy,joy,0,0,0,0,1,0,0,0
+Problem is that the ear loops are made of weak material and break easily.,problem is that the ear loops are made of weak material and break easily,0,Negative,-0.4939,fear,"fear, sadness, surprise",0,0,0,1,0,1,1,0
+Not nearly as good looking as the AMAZON picture makes it look.,not nearly as good looking as the amazon picture makes it look,0,Neutral,0.007,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+"But despite these few flaws, this case is of exceptional quality and well worth the additional costs of owning an official OEM product.",but despite these few flaws this case is of exceptional quality and well worth the additional costs of owning an official oem product,1,Positive,0.6592,sadness,"fear, sadness, trust",0,0,0,1,0,2,0,1
+How stupid is that?,how stupid is that,0,Negative,-0.5267,No dominant emotion,,0,0,0,0,0,0,0,0
+"I can hear while I'm driving in the car, and usually don't even have to put it on it's loudest setting.",i can hear while i'm driving in the car and usually don't even have to put it on it's loudest setting,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Seller shipped quickly and much cheaper than the competitors.,seller shipped quickly and much cheaper than the competitors,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Good show, Samsung.",good show samsung,1,Positive,0.4404,trust,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,2
+So I bought about 10 of these and saved alot of money.,so i bought about of these and saved alot of money,1,Positive,0.4215,anger,"anger, anticipation, joy, surprise, trust",1,1,0,0,1,0,1,1
+It always cuts out and makes a beep beep beep sound then says signal failed.,it always cuts out and makes a beep beep beep sound then says signal failed,0,Negative,-0.6705,No dominant emotion,,0,0,0,0,0,0,0,0
+Couldn't figure it out,couldn't figure it out,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"My phone sounded OK ( not great - OK), but my wife's phone was almost totally unintelligible, she couldn't understand a word being said on it.",my phone sounded ok not great ok but my wife's phone was almost totally unintelligible she couldn't understand a word being said on it,0,Neutral,-0.0466,trust,trust,0,0,0,0,0,0,0,1
+So I had to take the battery out of the phone put it all back together and then restart it.,so i had to take the battery out of the phone put it all back together and then restart it,0,Neutral,0.0,anger,anger,1,0,0,0,0,0,0,0
+"While I managed to bend the leaf spring back in place, the metal now has enough stress that it will break on the next drop.",while i managed to bend the leaf spring back in place the metal now has enough stress that it will break on the next drop,0,Negative,-0.5994,surprise,surprise,0,0,0,0,0,0,1,0
+Leopard Print is wonderfully wild!.,leopard print is wonderfully wild,1,Positive,0.636,surprise,"joy, surprise",0,0,0,0,1,0,2,0
+Works for me.,works for me,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Saggy, floppy piece of junk.",saggy floppy piece of junk,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+much better than the hard plastic cases.,much better than the hard plastic cases,1,Positive,0.3612,fear,"fear, sadness",0,0,0,1,0,1,0,0
+It also had a new problem.,it also had a new problem,0,Negative,-0.4019,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Happy so far!.,happy so far,1,Positive,0.6114,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+cool phone.,cool phone,1,Positive,0.3182,No dominant emotion,,0,0,0,0,0,0,0,0
+Works good.,works good,1,Positive,0.4404,anticipation,"anticipation, joy, surprise, trust",0,1,0,0,1,0,1,1
+Motorola finally got the voice quality of a bluetooth headset right.,motorola finally got the voice quality of a bluetooth headset right,1,Neutral,0.0,anticipation,"anticipation, disgust, joy, surprise, trust",0,1,1,0,1,0,1,1
+It looses connection to the phone even when it is within a couple feet between the two.,it looses connection to the phone even when it is within a couple feet between the two,0,Negative,-0.1531,No dominant emotion,,0,0,0,0,0,0,0,0
+"but it is great, i would really recommend it",but it is great i would really recommend it,1,Positive,0.8844,trust,trust,0,0,0,0,0,0,0,1
+Makes it easier to keep up with my bluetooth when I'm not wearing it.,makes it easier to keep up with my bluetooth when i'm not wearing it,0,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+As I said above....PRETTY USELESS!,as i said above pretty useless,0,Negative,-0.5893,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Never got it!!!!!,never got it,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+This pair of headphones is the worst that I have ever had sound-wise.,this pair of headphones is the worst that i have ever had sound wise,0,Negative,-0.6249,No dominant emotion,,0,0,0,0,0,0,0,0
+[...] down the drain because of a weak snap!,down the drain because of a weak snap,0,Negative,-0.4926,No dominant emotion,,0,0,0,0,0,0,0,0
+Does not charge the Cingular (ATT) 8525 phone.,does not charge the cingular att phone,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"You get extra minutes so that you can carry out the call and not get cut off.""",you get extra minutes so that you can carry out the call and not get cut off,1,Positive,0.2057,No dominant emotion,,0,0,0,0,0,0,0,0
+"However, after about a year, the fliptop started to get loose and wobbly and eventually my screen went black and I couldn't receive and place calls.",however after about a year the fliptop started to get loose and wobbly and eventually my screen went black and i couldn't receive and place calls,0,Negative,-0.3182,sadness,sadness,0,0,0,0,0,1,0,0
+I kept catching the cable on the seat and I had to pull the phone out to turn it on an off.,i kept catching the cable on the seat and i had to pull the phone out to turn it on an off,0,Neutral,0.0,surprise,surprise,0,0,0,0,0,0,1,0
+The headset fulfills my requirements so I am happy with my purchase.,the headset fulfills my requirements so i am happy with my purchase,1,Positive,0.7152,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+Logitech Bluetooth Headset is a 10!.,logitech bluetooth headset is a,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"I like the fact that it rests lightly against your ear, rather than inside.",i like the fact that it rests lightly against your ear rather than inside,1,Positive,0.3612,trust,trust,0,0,0,0,0,0,0,1
+A lot of websites have been rating this a very good phone and so do I.,a lot of websites have been rating this a very good phone and so do i,1,Positive,0.4927,anger,"anger, anticipation, fear, joy, sadness, surprise, trust",1,1,0,1,1,1,1,1
+I have tried these cables with my computer and my iPod and it works just fine.,i have tried these cables with my computer and my ipod and it works just fine,1,Positive,0.2023,surprise,surprise,0,0,0,0,0,0,1,0
+"The mic there is a joke, and the volume is quite low.",the mic there is a joke and the volume is quite low,0,Neutral,-0.0498,No dominant emotion,,0,0,0,0,0,0,0,0
+I'm returning them.,i'm returning them,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I does not maintain a connection with the computer while it is on my lap.,i does not maintain a connection with the computer while it is on my lap,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+It is easy to turn on and off when you are in the car and the volume controls are quite accessable.,it is easy to turn on and off when you are in the car and the volume controls are quite accessable,1,Positive,0.4404,No dominant emotion,,0,0,0,0,0,0,0,0
+I have had mine for about a year and this Christmas I bought some for the rest of the family.,i have had mine for about a year and this christmas i bought some for the rest of the family,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+"Otherwise, easy to install and use, clear sound.",otherwise easy to install and use clear sound,1,Positive,0.6705,anticipation,anticipation,0,1,0,0,0,0,0,0
+nice leather.,nice leather,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+I had to purchase a different case.,i had to purchase a different case,0,Neutral,0.0,fear,"fear, sadness",0,0,0,1,0,1,0,0
+It is a joy to use.,it is a joy to use,1,Positive,0.5859,joy,joy,0,0,0,0,1,0,0,0
+Very much disappointed with this company.,very much disappointed with this company,0,Negative,-0.5233,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+Very satisifed with that.,very satisifed with that,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+It didn't charge for me.,it didn't charge for me,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+This is the phone to get for 2005.... I just bought my S710a and all I can say is WOW!,this is the phone to get for i just bought my s a and all i can say is wow,1,Positive,0.7027,No dominant emotion,,0,0,0,0,0,0,0,0
+Buttons are too small.,buttons are too small,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Just reading on the specs alone makes you say WOW.,just reading on the specs alone makes you say wow,1,Positive,0.5473,No dominant emotion,,0,0,0,0,0,0,0,0
+Love it.. Great armband.,love it great armband,1,Positive,0.8519,joy,joy,0,0,0,0,1,0,0,0
+I really like this product over the Motorola because it is allot clearer on the ear piece and the mic.,i really like this product over the motorola because it is allot clearer on the ear piece and the mic,1,Positive,0.4201,No dominant emotion,,0,0,0,0,0,0,0,0
+"However, the keypads are so tinny that I sometimes reach the wrong buttons.",however the keypads are so tinny that i sometimes reach the wrong buttons,0,Negative,-0.4588,No dominant emotion,,0,0,0,0,0,0,0,0
+I exchanged the sony ericson z500a for this and I'm pretty happy with that decision.,i exchanged the sony ericson z a for this and i'm pretty happy with that decision,1,Positive,0.7845,anticipation,"anticipation, joy, trust",0,2,0,0,2,0,0,2
+I was very impressed with the price of the cases.,i was very impressed with the price of the cases,1,Positive,0.5256,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Also makes it easier to hold on to.,also makes it easier to hold on to,1,Positive,0.4215,No dominant emotion,,0,0,0,0,0,0,0,0
+"I use this product in a motor control center where there is a lot of high voltage humming from the equipment, and it works great!",i use this product in a motor control center where there is a lot of high voltage humming from the equipment and it works great,1,Positive,0.6588,trust,trust,0,0,0,0,0,0,0,1
+It's pretty easy.,it's pretty easy,1,Positive,0.7269,anticipation,"anticipation, joy, trust",0,1,0,0,1,0,0,1
+I cannot make calls at certain places.,i cannot make calls at certain places,0,Positive,0.2732,No dominant emotion,,0,0,0,0,0,0,0,0
+"however, my girl was complain that some time the phone doesn't wake up like normal phone does.",however my girl was complain that some time the phone doesn't wake up like normal phone does,0,Negative,-0.5588,anger,"anger, anticipation, sadness",1,1,0,0,0,1,0,0
+Beautiful styling though.,beautiful styling though,1,Positive,0.5994,joy,joy,0,0,0,0,1,0,0,0
+This company charge me a restocking fee and still not given me my refund back.,this company charge me a restocking fee and still not given me my refund back,0,Neutral,0.0,anger,anger,1,0,0,0,0,0,0,0
+I'm trying to return it for a refund.,i'm trying to return it for a refund,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+I plugged it in only to find out not a darn thing worked.,i plugged it in only to find out not a darn thing worked,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Excellent product.,excellent product,1,Positive,0.5719,joy,"joy, trust",0,0,0,0,1,0,0,1
+Earbud piece breaks easily.,earbud piece breaks easily,0,Positive,0.34,surprise,surprise,0,0,0,0,0,0,1,0
+Lousy product.,lousy product,0,Negative,-0.5423,No dominant emotion,,0,0,0,0,0,0,0,0
+This phone tries very hard to do everything but fails at it's very ability to be a phone.,this phone tries very hard to do everything but fails at it's very ability to be a phone,0,Negative,-0.1672,No dominant emotion,,0,0,0,0,0,0,0,0
+It is the best charger I have seen on the market yet.,it is the best charger i have seen on the market yet,1,Positive,0.6369,No dominant emotion,,0,0,0,0,0,0,0,0
+SWEETEST PHONE!!!,sweetest phone,1,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+":-)Oh, the charger seems to work fine.",oh the charger seems to work fine,1,Positive,0.2023,No dominant emotion,,0,0,0,0,0,0,0,0
+It fits so securely that the ear hook does not even need to be used and the sound is better directed through your ear canal.,it fits so securely that the ear hook does not even need to be used and the sound is better directed through your ear canal,1,Positive,0.7198,No dominant emotion,,0,0,0,0,0,0,0,0
+Not enough volume.,not enough volume,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Echo Problem....Very unsatisfactory,echo problem very unsatisfactory,0,Neutral,0.0,disgust,"disgust, fear, sadness",0,0,1,1,0,1,0,0
+you could only take 2 videos at a time and the quality was very poor.,you could only take videos at a time and the quality was very poor,0,Negative,-0.5256,anticipation,anticipation,0,1,0,0,0,0,0,0
+don't waste your money.,don't waste your money,0,Positive,0.3252,anger,"anger, anticipation, disgust, joy, surprise, trust",1,1,1,0,1,0,1,1
+I am going to have to be the first to negatively review this product.,i am going to have to be the first to negatively review this product,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+Adapter does not provide enough charging current.,adapter does not provide enough charging current,0,Neutral,0.0,trust,trust,0,0,0,0,0,0,0,1
+"There was so much hype over this phone that I assumed it was the best, my mistake.",there was so much hype over this phone that i assumed it was the best my mistake,0,Positive,0.4215,anticipation,"anticipation, sadness",0,1,0,0,0,1,0,0
+You also cannot take pictures with it in the case because the lense is covered.,you also cannot take pictures with it in the case because the lense is covered,0,Neutral,0.0,fear,"fear, sadness",0,0,0,1,0,1,0,0
+Phone falls out easily.,phone falls out easily,0,Positive,0.34,sadness,sadness,0,0,0,0,0,1,0,0
+"It didn't work, people can not hear me when I talk.",it didn't work people can not hear me when i talk,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The text messaging feature is really tricky to use.,the text messaging feature is really tricky to use,0,Negative,-0.2247,No dominant emotion,,0,0,0,0,0,0,0,0
+I'm really disappointed all I have now is a charger that doesn't work.,i'm really disappointed all i have now is a charger that doesn't work,0,Negative,-0.5256,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+Painful on the ear.,painful on the ear,0,Negative,-0.4404,anger,"anger, disgust, fear, sadness",1,0,1,1,0,1,0,0
+Lasted one day and then blew up.,lasted one day and then blew up,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+disappointed.,disappointed,0,Negative,-0.4767,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+Kind of flops around.,kind of flops around,0,Negative,-0.34,disgust,"disgust, joy, sadness, trust",0,0,1,0,1,1,0,1
+The screen does get smudged easily because it touches your ear and face.,the screen does get smudged easily because it touches your ear and face,0,Positive,0.34,No dominant emotion,,0,0,0,0,0,0,0,0
+What a piece of junk.. I lose more calls on this phone.,what a piece of junk i lose more calls on this phone,0,Negative,-0.4019,anger,"anger, disgust, fear, sadness, surprise",1,0,1,1,0,1,1,0
+Item Does Not Match Picture.,item does not match picture,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
+The only thing that disappoint me is the infra red port (irda).,the only thing that disappoint me is the infra red port irda,0,Negative,-0.4019,anger,"anger, disgust, sadness",1,0,1,0,0,1,0,0
+"You can not answer calls with the unit, never worked once!",you can not answer calls with the unit never worked once,0,Neutral,0.0,No dominant emotion,,0,0,0,0,0,0,0,0
